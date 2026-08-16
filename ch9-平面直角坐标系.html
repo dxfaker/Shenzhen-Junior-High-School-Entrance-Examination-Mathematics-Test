@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第九章 平面直角坐标系 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sb-title">第九章 平面直角坐标系</div>
+    <div class="sb-sub">初一春季 · 人教</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp1">坐标与象限</a>
+      <a class="sb-item" href="#kp2">位置与平移</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">坐标与象限</a>
+      <a class="sb-item" href="#q2">坐标表示位置</a>
+      <a class="sb-item" href="#q3">坐标平移</a>
+    </div>
+    <div class="sb-group"><a class="sb-item" href="index.html">← 返回目录</a></div>
+  </nav>
+
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一春季 / 第九章 平面直角坐标系</div>
+    <h1 class="chapter-title">第九章　平面直角坐标系</h1>
+    <p class="chapter-intro">用有序数对（坐标）确定平面内点的位置，建立图形与数量之间的联系，并研究坐标平移。</p>
+
+    <section class="block" id="kp1">
+      <h3 class="sec-title">9.1　用坐标描述平面内点的位置</h3>
+      <div class="card">
+        <div class="card-title">有序数对与位置的确定</div>
+        <ul>
+          <li><b>有顺序的两个数 $a$ 与 $b$ 组成的数对叫有序数对，记作 $(a,b)$</b>；$(a,b)$ 与 $(b,a)$ 表示不同的位置</li>
+          <li>可用有序数对确定平面内点的位置：座位"第 3 排第 4 列"、点的坐标 $(x,y)$、经纬度"北纬 $39.9^\circ$、东经 $116.3^\circ$"等</li>
+          <li>用"表示方向的角 + 距离"也可以确定位置（如"北偏东 $60^\circ$，35 海里"）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">平面直角坐标系</div>
+        <ul>
+          <li><b>在平面内画两条互相垂直、原点重合的数轴，组成平面直角坐标系</b>；水平的数轴叫 $x$ 轴（横轴），习惯上取向右为正方向；竖直的数轴叫 $y$ 轴（纵轴），向上为正；两坐标轴的交点 $O$ 叫原点</li>
+          <li>由点 $P$ 分别向 $x$ 轴、$y$ 轴作垂线，垂足在 $x$ 轴、$y$ 轴上的坐标分别是 $a$、$b$，则有序数对 $(a,b)$ 叫点 $P$ 的<b>坐标</b>，记作 $P(a,b)$；$a$ 叫横坐标，$b$ 叫纵坐标</li>
+          <li><b>坐标平面内的点与有序实数对是一一对应的</b>：每个点都有唯一的坐标，每个坐标都对应唯一的一点</li>
+          <li>原点 $O$ 的坐标是 $(0,0)$；描点的方法：在 $x$ 轴上找表示 $a$ 的点、$y$ 轴上找表示 $b$ 的点，过这两点分别作 $x$、$y$ 轴的垂线，交点即所求点</li>
+        </ul>
+
+        <div class="stat-fig">
+<svg width="400" height="340" viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg">
+<line x1="34" y1="18" x2="34" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="68" y1="18" x2="68" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="102" y1="18" x2="102" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="136" y1="18" x2="136" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="170" y1="18" x2="170" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="204" y1="18" x2="204" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="238" y1="18" x2="238" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="272" y1="18" x2="272" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="306" y1="18" x2="306" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="340" y1="18" x2="340" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="326" x2="384" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="292" x2="384" y2="292" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="258" x2="384" y2="258" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="224" x2="384" y2="224" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="190" x2="384" y2="190" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="156" x2="384" y2="156" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="122" x2="384" y2="122" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="88" x2="384" y2="88" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="54" x2="384" y2="54" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="18" y1="190" x2="386" y2="190" stroke="#333" stroke-width="1.6"/>
+<polygon points="386,185 398,190 386,195" fill="#333"/>
+<line x1="170" y1="14" x2="170" y2="324" stroke="#333" stroke-width="1.6"/>
+<polygon points="165,14 170,2 175,14" fill="#333"/>
+<text x="34" y="206" font-size="11" text-anchor="middle" fill="#333">-4</text>
+<text x="68" y="206" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<text x="102" y="206" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="136" y="206" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="204" y="206" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="238" y="206" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="272" y="206" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="306" y="206" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="340" y="206" font-size="11" text-anchor="middle" fill="#333">5</text>
+<text x="162" y="330" font-size="11" text-anchor="middle" fill="#333">-4</text>
+<text x="162" y="296" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<text x="162" y="262" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="162" y="228" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="162" y="160" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="162" y="126" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="162" y="92" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="162" y="58" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="177" y="206" font-size="12" fill="#333">O</text>
+<text x="392" y="182" font-size="13" fill="#333">x</text>
+<text x="178" y="12" font-size="13" fill="#333">y</text>
+<line x1="272" y1="54" x2="272" y2="190" stroke="#999" stroke-width="1.2" stroke-dasharray="5,3"/>
+<line x1="272" y1="54" x2="170" y2="54" stroke="#999" stroke-width="1.2" stroke-dasharray="5,3"/>
+<circle cx="272" cy="190" r="3" fill="#c0392b"/>
+<circle cx="170" cy="54" r="3" fill="#c0392b"/>
+<circle cx="272" cy="54" r="4" fill="#2980b9"/>
+<text x="282" y="58" font-size="13" fill="#2980b9">P(3,4)</text>
+<text x="282" y="206" font-size="11" fill="#c0392b">3</text>
+<text x="156" y="58" font-size="11" fill="#c0392b">4</text>
+</svg>
+          <div class="stat-cap">由点 P 向两坐标轴作垂线，垂足对应的数 (3,4) 即点 P 的坐标</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">象限与坐标轴</div>
+        <div class="eq-block">$$\text{Ⅰ}(+,+)\quad \text{Ⅱ}(-,+)\quad \text{Ⅲ}(-,-)\quad \text{Ⅳ}(+,-)$$</div>
+        <ul>
+          <li>两条坐标轴把坐标平面分成四个部分，每个部分叫一个<b>象限</b>，按逆时针方向依次叫第一、二、三、四象限</li>
+          <li><b>坐标轴上的点不属于任何象限</b>：$x$ 轴上的点纵坐标为 0（记 $(a,0)$），$y$ 轴上的点横坐标为 0（记 $(0,b)$）</li>
+          <li>各象限内点 $(x,y)$ 的符号：Ⅰ象限 $x&gt;0,y&gt;0$；Ⅱ象限 $x&lt;0,y&gt;0$；Ⅲ象限 $x&lt;0,y&lt;0$；Ⅳ象限 $x&gt;0,y&lt;0$</li>
+          <li>由坐标的正负可判断点所在象限；由 $xy&gt;0$ 知点在一、三象限，$xy&lt;0$ 知点在二、四象限，$xy=0$ 知点在坐标轴上</li>
+        </ul>
+
+        <div class="stat-fig">
+<svg width="360" height="300" viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg">
+<line x1="5" y1="18" x2="5" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="45" y1="18" x2="45" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="85" y1="18" x2="85" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="125" y1="18" x2="125" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="165" y1="18" x2="165" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="205" y1="18" x2="205" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="245" y1="18" x2="245" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="285" y1="18" x2="285" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="325" y1="18" x2="325" y2="286" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="325" x2="344" y2="325" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="285" x2="344" y2="285" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="245" x2="344" y2="245" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="205" x2="344" y2="205" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="165" x2="344" y2="165" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="125" x2="344" y2="125" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="85" x2="344" y2="85" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="45" x2="344" y2="45" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="5" x2="344" y2="5" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="18" y1="165" x2="346" y2="165" stroke="#333" stroke-width="1.6"/>
+<polygon points="346,160 358,165 346,170" fill="#333"/>
+<line x1="165" y1="14" x2="165" y2="284" stroke="#333" stroke-width="1.6"/>
+<polygon points="160,14 165,2 170,14" fill="#333"/>
+<text x="5" y="181" font-size="11" text-anchor="middle" fill="#333">-4</text>
+<text x="45" y="181" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<text x="85" y="181" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="125" y="181" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="205" y="181" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="245" y="181" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="285" y="181" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="325" y="181" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="157" y="329" font-size="11" text-anchor="middle" fill="#333">-4</text>
+<text x="157" y="289" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<text x="157" y="249" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="157" y="209" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="157" y="129" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="157" y="89" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="157" y="49" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="157" y="9" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="172" y="181" font-size="12" fill="#333">O</text>
+<text x="352" y="157" font-size="13" fill="#333">x</text>
+<text x="173" y="12" font-size="13" fill="#333">y</text>
+<circle cx="245" cy="85" r="4" fill="#2980b9"/>
+<text x="245" y="107" font-size="13" text-anchor="middle" fill="#2980b9">Ⅰ  (+,+)</text>
+<circle cx="85" cy="85" r="4" fill="#c0392b"/>
+<text x="85" y="107" font-size="13" text-anchor="middle" fill="#c0392b">Ⅱ  (−,+)</text>
+<circle cx="85" cy="245" r="4" fill="#27ae60"/>
+<text x="85" y="267" font-size="13" text-anchor="middle" fill="#27ae60">Ⅲ  (−,−)</text>
+<circle cx="245" cy="245" r="4" fill="#8e44ad"/>
+<text x="245" y="267" font-size="13" text-anchor="middle" fill="#8e44ad">Ⅳ  (+,−)</text>
+<text x="180" y="288" font-size="12" text-anchor="middle" fill="#666">按逆时针：一 → 二 → 三 → 四象限</text>
+</svg>
+          <div class="stat-cap">四个象限内点的坐标符号（坐标轴上的点不属于任何象限）</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">特殊点的坐标特征</div>
+        <ul>
+          <li><b>平行于 $x$ 轴的直线</b>上所有点的纵坐标相等；<b>平行于 $y$ 轴的直线</b>上所有点的横坐标相等</li>
+          <li><b>一、三象限角平分线</b>上的点：横坐标等于纵坐标（$x=y$）；<b>二、四象限角平分线</b>上的点：横纵坐标互为相反数（$x+y=0$）</li>
+          <li><b>点到坐标轴的距离</b>：到 $x$ 轴的距离 $=|纵坐标|$，到 $y$ 轴的距离 $=|横坐标|$（如点 $(-3,4)$ 到 $x$ 轴距离 4、到 $y$ 轴距离 3）</li>
+          <li>点 $P(x,y)$ 到原点的距离 $OP=\sqrt{x^2+y^2}$（利用勾股定理，八上学习）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">用坐标描述简单几何图形</div>
+        <ul>
+          <li>几何图形由点组成，可以建立坐标系后用顶点的坐标描述图形（如正方形、三角形），再研究其边长、面积</li>
+          <li>建系技巧：把某个顶点放在原点、把某条边放在坐标轴上，可使坐标最简单（如正方形 $ABCD$ 边长为 6，可建系使 $A(0,0)$，$B(6,0)$，$C(6,6)$，$D(0,6)$）</li>
+          <li>对称图形：关于 $x$ 轴对称的两点横坐标相同、纵坐标互为相反数；关于 $y$ 轴对称的两点纵坐标相同、横坐标互为相反数；关于原点对称的两点横、纵坐标都互为相反数</li>
+        </ul>
+
+        <div class="stat-fig">
+<svg width="380" height="340" viewBox="0 0 380 340" xmlns="http://www.w3.org/2000/svg">
+<line x1="45" y1="18" x2="45" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="75" y1="18" x2="75" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="105" y1="18" x2="105" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="135" y1="18" x2="135" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="165" y1="18" x2="165" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="195" y1="18" x2="195" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="225" y1="18" x2="225" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="255" y1="18" x2="255" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="285" y1="18" x2="285" y2="326" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="305" x2="364" y2="305" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="275" x2="364" y2="275" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="245" x2="364" y2="245" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="215" x2="364" y2="215" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="185" x2="364" y2="185" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="155" x2="364" y2="155" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="125" x2="364" y2="125" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="95" x2="364" y2="95" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="65" x2="364" y2="65" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="18" y1="185" x2="366" y2="185" stroke="#333" stroke-width="1.6"/>
+<polygon points="366,180 378,185 366,190" fill="#333"/>
+<line x1="165" y1="14" x2="165" y2="324" stroke="#333" stroke-width="1.6"/>
+<polygon points="160,14 165,2 170,14" fill="#333"/>
+<text x="45" y="201" font-size="11" text-anchor="middle" fill="#333">-4</text>
+<text x="75" y="201" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<text x="105" y="201" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="135" y="201" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="195" y="201" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="225" y="201" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="255" y="201" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="285" y="201" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="157" y="309" font-size="11" text-anchor="middle" fill="#333">-4</text>
+<text x="157" y="279" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<text x="157" y="249" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="157" y="219" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="157" y="159" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="157" y="129" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="157" y="99" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="157" y="69" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="172" y="201" font-size="12" fill="#333">O</text>
+<text x="372" y="177" font-size="13" fill="#333">x</text>
+<text x="173" y="12" font-size="13" fill="#333">y</text>
+<line x1="225" y1="95" x2="225" y2="275" stroke="#999" stroke-width="1.1" stroke-dasharray="5,3"/>
+<line x1="225" y1="95" x2="105" y2="95" stroke="#999" stroke-width="1.1" stroke-dasharray="5,3"/>
+<line x1="225" y1="95" x2="105" y2="275" stroke="#999" stroke-width="1.1" stroke-dasharray="5,3"/>
+<circle cx="225" cy="95" r="4" fill="#222"/>
+<text x="233" y="99" font-size="12" fill="#222">P(2,3)</text>
+<circle cx="225" cy="275" r="4" fill="#c0392b"/>
+<text x="233" y="279" font-size="12" fill="#c0392b">P₁(2,−3) x轴对称</text>
+<circle cx="105" cy="95" r="4" fill="#2980b9"/>
+<text x="97" y="99" font-size="12" text-anchor="end" fill="#2980b9">P₂(−2,3) y轴对称</text>
+<circle cx="105" cy="275" r="4" fill="#27ae60"/>
+<text x="97" y="279" font-size="12" text-anchor="end" fill="#27ae60">P₃(−2,−3) 原点对称</text>
+</svg>
+          <div class="stat-cap">P(2,3) 关于 x 轴、y 轴、原点的对称点</div>
+        </div>
+        <div class="stat-fig">
+<svg width="360" height="310" viewBox="0 0 360 310" xmlns="http://www.w3.org/2000/svg">
+<line x1="69" y1="18" x2="69" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="105" y1="18" x2="105" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="141" y1="18" x2="141" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="177" y1="18" x2="177" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="213" y1="18" x2="213" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="249" y1="18" x2="249" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="285" y1="18" x2="285" y2="296" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="261" x2="344" y2="261" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="225" x2="344" y2="225" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="189" x2="344" y2="189" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="153" x2="344" y2="153" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="117" x2="344" y2="117" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="81" x2="344" y2="81" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="18" y1="225" x2="346" y2="225" stroke="#333" stroke-width="1.6"/>
+<polygon points="346,220 358,225 346,230" fill="#333"/>
+<line x1="105" y1="14" x2="105" y2="294" stroke="#333" stroke-width="1.6"/>
+<polygon points="100,14 105,2 110,14" fill="#333"/>
+<text x="69" y="241" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="141" y="241" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="177" y="241" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="213" y="241" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="249" y="241" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="285" y="241" font-size="11" text-anchor="middle" fill="#333">5</text>
+<text x="97" y="265" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="97" y="193" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="97" y="157" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="97" y="121" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="97" y="85" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="112" y="241" font-size="12" fill="#333">O</text>
+<text x="352" y="217" font-size="13" fill="#333">x</text>
+<text x="113" y="12" font-size="13" fill="#333">y</text>
+<rect x="105" y="81" width="144" height="144" fill="#eef4fb" stroke="#2980b9" stroke-width="2"/>
+<circle cx="105" cy="225" r="4" fill="#2980b9"/>
+<circle cx="249" cy="225" r="4" fill="#2980b9"/>
+<circle cx="249" cy="81" r="4" fill="#2980b9"/>
+<circle cx="105" cy="81" r="4" fill="#2980b9"/>
+<text x="99" y="245" font-size="12" text-anchor="end" fill="#222">A(0,0)</text>
+<text x="249" y="245" font-size="12" text-anchor="middle" fill="#222">B(4,0)</text>
+<text x="249" y="73" font-size="12" text-anchor="middle" fill="#222">C(4,4)</text>
+<text x="99" y="73" font-size="12" text-anchor="end" fill="#222">D(0,4)</text>
+<text x="177" y="153" font-size="12" text-anchor="middle" fill="#666">边长 4</text>
+</svg>
+          <div class="stat-cap">用顶点坐标描述正方形（A(0,0)、B(4,0)、C(4,4)、D(0,4)）</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="kp2">
+      <h3 class="sec-title">9.2　坐标方法的简单应用</h3>
+      <div class="card">
+        <div class="card-title">用坐标表示地理位置</div>
+        <ul>
+          <li><b>绘制区域平面图的一般步骤</b>：① 建立平面直角坐标系，选择适当参照点为原点，确定 $x$、$y$ 轴正方向；② 根据具体问题确定单位长度；③ 在坐标平面内画出各点，写出各点的坐标和各地点名称</li>
+          <li>选原点：常选明显地点（如学校、天安门）为原点；正东、正北方向作 $x$、$y$ 轴正方向最简便</li>
+          <li>也可用<b>表示方向的角 + 距离</b>描述位置：如救生船在遇险船"北偏东 $60^\circ$、35 海里"处，反过来遇险船在救生船"南偏西 $60^\circ$、35 海里"处（方向相反、距离不变）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">用坐标表示平移</div>
+        <ul>
+          <li><b>点的平移规律</b>：点 $(x,y)$ 向右平移 $a$ 个单位 → $(x+a,y)$；向左平移 $a$ 个单位 → $(x-a,y)$；向上平移 $b$ 个单位 → $(x,y+b)$；向下平移 $b$ 个单位 → $(x,y-b)$</li>
+          <li>口诀：<b>左减右加（横坐标）、上加下减（纵坐标）</b></li>
+          <li><b>图形的平移</b>：把图形上各点的横、纵坐标都作相应的加减（图形平移 = 各点坐标整体变化）；反过来，由坐标的变化可判断平移的方向和距离</li>
+          <li>依次沿两个坐标轴方向的平移，可以看作一次平移完成（如先向下平移 7 再向右平移 8，相当于一次斜向平移）</li>
+          <li>平移只改变位置，不改变图形的形状、大小、方向；对应点连线的方向是平移方向</li>
+        </ul>
+
+        <div class="stat-fig">
+<svg width="380" height="330" viewBox="0 0 380 330" xmlns="http://www.w3.org/2000/svg">
+<line x1="66" y1="18" x2="66" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="98" y1="18" x2="98" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="130" y1="18" x2="130" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="162" y1="18" x2="162" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="194" y1="18" x2="194" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="226" y1="18" x2="226" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="258" y1="18" x2="258" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="290" y1="18" x2="290" y2="316" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="264" x2="364" y2="264" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="232" x2="364" y2="232" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="200" x2="364" y2="200" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="168" x2="364" y2="168" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="136" x2="364" y2="136" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="104" x2="364" y2="104" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="20" y1="72" x2="364" y2="72" stroke="#eaeaea" stroke-width="0.8"/>
+<line x1="18" y1="200" x2="366" y2="200" stroke="#333" stroke-width="1.6"/>
+<polygon points="366,195 378,200 366,205" fill="#333"/>
+<line x1="130" y1="14" x2="130" y2="314" stroke="#333" stroke-width="1.6"/>
+<polygon points="125,14 130,2 135,14" fill="#333"/>
+<text x="66" y="216" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="98" y="216" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="162" y="216" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="194" y="216" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="226" y="216" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="258" y="216" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="290" y="216" font-size="11" text-anchor="middle" fill="#333">5</text>
+<text x="122" y="268" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<text x="122" y="236" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<text x="122" y="172" font-size="11" text-anchor="middle" fill="#333">1</text>
+<text x="122" y="140" font-size="11" text-anchor="middle" fill="#333">2</text>
+<text x="122" y="108" font-size="11" text-anchor="middle" fill="#333">3</text>
+<text x="122" y="76" font-size="11" text-anchor="middle" fill="#333">4</text>
+<text x="137" y="216" font-size="12" fill="#333">O</text>
+<text x="372" y="192" font-size="13" fill="#333">x</text>
+<text x="138" y="12" font-size="13" fill="#333">y</text>
+<line x1="170" y1="136" x2="250" y2="136" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="255,131 263,136 255,141" fill="#c0392b"/>
+<line x1="258" y1="144" x2="258" y2="64" stroke="#27ae60" stroke-width="1.8"/>
+<polygon points="253,75 258,67 263,75" fill="#27ae60"/>
+<text x="210" y="130" font-size="12" text-anchor="middle" fill="#c0392b">向右平移 3（横坐标 +3）</text>
+<text x="268" y="104" font-size="12" fill="#27ae60">向上平移 2（纵坐标 +2）</text>
+<circle cx="162" cy="136" r="4" fill="#222"/>
+<circle cx="258" cy="136" r="4" fill="#c0392b"/>
+<circle cx="258" cy="72" r="4" fill="#27ae60"/>
+<text x="156" y="156" font-size="12" text-anchor="end" fill="#222">P(1,2)</text>
+<text x="266" y="156" font-size="12" fill="#c0392b">P′(4,2)</text>
+<text x="266" y="76" font-size="12" fill="#27ae60">P″(4,4)</text>
+</svg>
+          <div class="stat-cap">点 P(1,2) 向右平移 3 得 P′(4,2)，再向上平移 2 得 P″(4,4)</div>
+        </div>
+      </div>
+    </section>
+
+<div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 坐标与象限</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">在平面直角坐标系中描出下列各点，并指出所在象限：$A(2,3)$，$B(-2,3)$，$C(-2,-3)$，$D(2,-3)$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$A$ Ⅰ、$B$ Ⅱ、$C$ Ⅲ、$D$ Ⅳ</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（由位置写坐标）</div>
+        <div class="example"><div class="ex-body">标出下列各点并写坐标：<br>点 $A$ 在 $y$ 轴上、原点上方、距原点 2 个单位；点 $B$ 在 $x$ 轴上、原点右侧、距原点 1 个单位；点 $C$ 在 $x$ 轴上方 $y$ 轴右侧、到每条坐标轴距离都是 2 个单位；点 $D$ 在 $x$ 轴上、原点右侧、距原点 3 个单位；点 $E$ 在 $x$ 轴上方 $y$ 轴右侧、到 $x$ 轴距离 2、到 $y$ 轴距离 4。依次连接这些点得到什么图形？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$A(0,2),\ B(1,0),\ C(2,2),\ D(3,0),\ E(4,2)$；连接得到"M"形</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（点到坐标轴的距离）</div>
+        <div class="example"><div class="ex-body">点 $P(-3,4)$ 到 $x$ 轴的距离是 ____，到 $y$ 轴的距离是 ____；点 $Q(5,-2)$ 呢？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">到 $x$ 轴距离 $=|纵坐标|=4$，到 $y$ 轴距离 $=|横坐标|=3$；$Q$：到 $x$ 轴距离 2、到 $y$ 轴距离 5</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（点的规律）</div>
+        <div class="example"><div class="ex-body">描出 $A(-4,-4),\ B(-2,-2),\ C(3,3),\ D(5,5),\ E(-3,-3),\ F(0,0)$，这些点有什么关系？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">都在直线 $y=x$ 上（横坐标等于纵坐标）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">（1）点 $P(x,y)$ 的坐标满足 $xy\gt 0$，则 $P$ 在第 ____ 象限；满足 $xy=0$ 呢？<br>（2）点 $A$ 在 $y$ 轴上、原点上方、距原点 2 个单位，则 $A$ 的坐标是 ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）一或三象限；坐标轴上　（2）$(0,2)$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 坐标表示位置</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">以学校为原点、正东为 $x$ 轴正方向、正北为 $y$ 轴正方向，单位长度 1 km：李明家在学校以东 1 km 再往北 1.5 km 处，用坐标表示为 ____；张华家在西 2 km 再往南 0.5 km 处，用坐标表示为 ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$(1,1.5)$；$(-2,-0.5)$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（方向+距离）</div>
+        <div class="example"><div class="ex-body">一艘船在 $A$ 处遇险，救生船在 $B$ 处：救生船在遇险船北偏东 $60^\circ$、距离 35 n mile 处，则遇险船相对于救生船的位置如何描述？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">南偏西 $60^\circ$、距离 35 n mile 处</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 坐标平移</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">（1）把点 $A(-2,-1)$ 向右平移 5 个单位，再向上平移 4 个单位，得到点 $A'$，求 $A'$ 的坐标；<br>（2）点 $P(-3,1)$ 先向右平移 3、再向上平移 2，求对应点 $P'$ 的坐标。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$A'(3,3)$　（2）$P'(0,3)$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">三角形 $ABC$ 顶点 $A(-2,3),\ B(-4,-1),\ C(2,0)$ 平移后 $A$ 到 $A_1(3,6)$，写出平移方式及 $B_1,C_1$ 的坐标。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">右移 5、上移 3：$B_1(1,2)$，$C_1(7,3)$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式2（平行四边形平移）</div>
+        <div class="example"><div class="ex-body">平行四边形 $ABCO$ 的顶点坐标是 $A(\sqrt3,\sqrt3),\ B(3\sqrt3,\sqrt3),\ C(2\sqrt3,0),\ O(0,0)$，将它向左平移 $\sqrt3$ 个单位，求平移后四个顶点的坐标。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">横坐标都减 $\sqrt3$：$A'(0,\sqrt3),\ B'(2\sqrt3,\sqrt3),\ C'(\sqrt3,0),\ O'(-\sqrt3,0)$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式3（坐标特点）</div>
+        <div class="example"><div class="ex-body">（1）坐标 $(x,3)$ 中的 $x$ 取 $-3,-2,-1,0,1,2,3$ 时表示的点是否在一条直线上？这条直线与 $x$ 轴有什么关系？<br>（2）坐标 $(3,y)$ 中的 $y$ 取不同值时呢？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）在直线 $y=3$ 上，与 $x$ 轴平行（在上方 3 个单位）<br>（2）在直线 $x=3$ 上，与 $y$ 轴平行（在右侧 3 个单位）</div></details></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

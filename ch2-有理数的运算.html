@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第二章 有理数的运算 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+
+  <nav class="sidebar">
+    <div class="sb-title">第二章 有理数的运算</div>
+    <div class="sb-sub">初一秋季 · 人教 + 培优拓展</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp1">加法与减法</a>
+      <a class="sb-item" href="#kp2">乘法与除法</a>
+      <a class="sb-item" href="#kp3">乘方与科学记数法</a>
+      <a class="sb-item" href="#kp4">混合运算与巧算</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">有理数加法</a>
+      <a class="sb-item" href="#q2">加法运算律</a>
+      <a class="sb-item" href="#q3">减法与加减混合</a>
+      <a class="sb-item" href="#q4">加减应用题</a>
+      <a class="sb-item" href="#q5">乘法与倒数</a>
+      <a class="sb-item" href="#q6">有理数除法</a>
+      <a class="sb-item" href="#q7">乘方</a>
+      <a class="sb-item" href="#q8">科学记数法</a>
+      <a class="sb-item" href="#q9">混合运算</a>
+      <a class="sb-item" href="#q10">24 点</a>
+      <a class="sb-item" href="#q11">裂项相消</a>
+      <a class="sb-item" href="#q12">倒序相加</a>
+    </div>
+    <div class="sb-group">
+      <a class="sb-item" href="index.html">← 返回目录</a>
+    </div>
+  </nav>
+
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一秋季 / 第二章 有理数的运算</div>
+    <h1 class="chapter-title">第二章　有理数的运算</h1>
+    <p class="chapter-intro">把非负有理数的加法、乘法推广到有理数范围，并研究它们的逆运算（减法、除法），引入乘方；借助绝对值把负数运算转化为正数运算。同时介绍科学记数法、近似数与巧算。</p>
+
+    <!-- ==================== 知识点 ==================== -->
+
+    <section class="block" id="kp1">
+      <h3 class="sec-title">2.1　加法与减法</h3>
+      <div class="card">
+        <div class="card-title">有理数加法法则</div>
+        <ul>
+          <li>（1）同号两数相加：符号不变，绝对值相加</li>
+          <li>（2）异号两数相加：绝对值相等时和为 0；绝对值不相等时，<b>取绝对值较大的数的符号</b>，并用较大的绝对值减去较小的绝对值</li>
+          <li>（3）一个数同 0 相加，仍得这个数</li>
+        </ul>
+        <p>总结：两数相加，<b>先定符号，再算绝对值</b>。</p>
+        <p>口诀：同号相加一边倒；异号相加"大"减"小"；值相等"零"正好；数零相加变不了。（"大""小"指两个数绝对值的大小）</p>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">加法运算律与运算技巧</div>
+        <ul>
+          <li><b>交换律</b>：$a+b=b+a$（交换位置时，加数前的符号要一起移动）</li>
+          <li><b>结合律</b>：$(a+b)+c=a+(b+c)$（可以先把符号相同的数相加）</li>
+          <li>运算技巧：① 有互为相反数的先结合得零；② 能凑整的数先结合；③ 分数与小数同时出现时统一形式；④ 带分数分为整数与分数两部分分别运算；⑤ 同分母分数（或易通分的分数）先结合</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">有理数减法法则</div>
+        <ul>
+          <li>（1）减去一个数，等于加上这个数的相反数：$a-b=a+(-b)$</li>
+          <li>（2）0 减去任何数，等于这个数的相反数：$0-a=-a$</li>
+          <li>（3）利用数轴判断差的符号：数轴上右侧的数减左侧的数，结果为正数；左侧的数减右侧的数，结果为负数</li>
+        </ul>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">加减混合统一成加法（省略加号的和式）</div>
+        <ul>
+          <li>依据：有理数减法法则（减法转化为加法）</li>
+          <li>省略写法：在和式里把各个加数的括号和它前面的加号省略不写，如 $-12-8-6+5$</li>
+          <li>和式的两种读法：① 把各数前的符号看作<b>性质符号</b>，读作"负 12、负 8、负 6、正 5 的和"；② 把符号看作运算符号，读作"负 12 减 8 减 6 加 5"</li>
+          <li><b>加号可以省略，但必须保留性质符号</b>；省略加号的和式中每一个数连同它的性质符号可以看成一项</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp2">
+      <h3 class="sec-title">2.2　乘法与除法</h3>
+      <div class="card">
+        <div class="card-title">有理数乘法法则</div>
+        <ul>
+          <li>（1）两数相乘，同号得正，异号得负，并把绝对值相乘</li>
+          <li>（2）任何数同 0 相乘，积仍为 0</li>
+          <li>运算分两步：<b>一是确定积的符号，二是求出积的绝对值</b></li>
+          <li>多个不为 0 的数相乘：负因数的个数是<b>偶数</b>时积为正，是<b>奇数</b>时积为负；若有乘数为 0，积为 0</li>
+        </ul>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">乘法运算律</div>
+        <ul>
+          <li><b>交换律</b>：$ab=ba$（两个数相乘，交换乘数的位置，积不变）</li>
+          <li><b>结合律</b>：$(ab)c=a(bc)$（三个数相乘，先把前两个数相乘或先把后两个数相乘，积不变）</li>
+          <li><b>分配律</b>：$a(b+c)=ab+ac$（一个数同两个数的和相乘，等于把这个数分别同这两个数相乘，再把积相加）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">倒数的定义与求法</div>
+        <ul>
+          <li>乘积为 <b>1</b> 的两个数互为倒数；乘积为 <b>$-1$</b> 的两个数互为负倒数</li>
+          <li>$a\ (a\neq0)$ 的倒数是 $\dfrac{1}{a}$，负倒数是 $-\dfrac{1}{a}$</li>
+          <li>一个正数的倒数仍是正数，一个负数的倒数仍是负数</li>
+          <li><b>0 没有倒数，也没有负倒数</b></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">有理数除法法则</div>
+        <ul>
+          <li><b>法则 1</b>：除以一个数等于乘以这个数的倒数，$a\div b=a\times\dfrac{1}{b}\ (b\neq0)$</li>
+          <li><b>法则 2</b>：两数相除，同号得正，异号得负，并把绝对值相除</li>
+          <li>0 除以任何一个非零数都得 0；<b>0 不能作除数</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp3">
+      <h3 class="sec-title">2.3　乘方与科学记数法</h3>
+      <div class="card">
+        <div class="card-title">有理数的乘方</div>
+        <ul>
+          <li>意义：$n$ 个相同因数相乘，记作 $a^n$。求 $n$ 个相同因数的积的运算叫<b>乘方</b>，结果叫<b>幂</b>；$a$ 叫底数，$n$ 叫指数</li>
+          <li>符号确定：正数的任何次幂都是正数；0 的任何正整数次幂都是 0；<b>负数的奇次幂是负数，偶次幂是正数</b></li>
+          <li>一个数可看作它本身的一次方（指数 1 通常省略）；$a^2$ 叫平方，$a^3$ 叫立方</li>
+          <li>底数是负数或分数时，要先用括号括上：$(-3)^2$ 不能写成 $-3^2$</li>
+          <li>偶次幂具有非负性（$a^2\ge0$），奇次幂具有保号性（符号与原数相同）</li>
+          <li>注意：$(-2)^4=16$，但 $-2^4=-16$</li>
+          <li><b>底数互为相反数</b>：$(-a)^n$（$n$ 偶）$=a^n$，$(-a)^n$（$n$ 奇）$=-a^n$，如 $(-3)^2=9$、$(-3)^3=-27$；$(-a)^2=a^2$</li>
+          <li><b>幂的混合运算</b>：先算乘方，再乘除，后加减（乘方优先于乘除）；带括号的乘方先算括号内</li>
+          <li>运算技巧：$a^n\times b^n=(ab)^n$（同指数幂相乘，底数相乘指数不变），如 $2^3\times5^3=10^3=1000$</li>
+          <li>科学记数法中的幂：$10^n$ 是 1 后面 $n$ 个 0；$10^{-n}$ 是小数点后 $n$ 位（第一位非零前 $n$ 个 0）</li>
+
+        <div class="stat-fig">
+<svg width="440" height="250" viewBox="0 0 440 250" xmlns="http://www.w3.org/2000/svg">
+  <!-- 表达式：2 与 5 紧贴，= 32 -->
+  <text x="135" y="145" font-size="58" text-anchor="middle" fill="#333">2</text>
+  <text x="172" y="88" font-size="27" text-anchor="middle" fill="#333">5</text>
+  <text x="252" y="145" font-size="38" text-anchor="middle" fill="#333">= 32</text>
+
+  <!-- 指数：上方短箭头指向右上角小写的 5 -->
+  <line x1="172" y1="42" x2="172" y2="58" stroke="#555" stroke-width="1.2"/>
+  <polygon points="168,58 176,58 172,65" fill="#555"/>
+  <text x="172" y="32" font-size="13.5" text-anchor="middle" fill="#555">指数</text>
+
+  <!-- 底数：下方短箭头指向 2 -->
+  <line x1="135" y1="196" x2="135" y2="162" stroke="#555" stroke-width="1.2"/>
+  <polygon points="131,162 139,162 135,155" fill="#555"/>
+  <text x="135" y="214" font-size="13.5" text-anchor="middle" fill="#555">底数</text>
+
+  <!-- 幂：下方短箭头指向结果 32 -->
+  <line x1="292" y1="196" x2="292" y2="162" stroke="#555" stroke-width="1.2"/>
+  <polygon points="288,162 296,162 292,155" fill="#555"/>
+  <text x="292" y="214" font-size="13.5" text-anchor="middle" fill="#555">幂</text>
+
+  <!-- 说明 -->
+  <text x="220" y="238" font-size="12.5" text-anchor="middle" fill="#888">2⁵ 读作"2 的 5 次方"（或"2 的 5 次幂"），2⁵ = 2×2×2×2×2 = 32</text>
+</svg>
+          <div class="stat-cap">乘方各部分的名称：aⁿ 中 a 是底数、n 是指数、aⁿ 整体（结果）叫幂</div>
+        </div>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">科学记数法</div>
+        <ul>
+          <li>把一个大于 10 的数表示成 $a\times10^n$ 的形式（$1\le|a|\lt 10$，$n$ 是正整数），叫科学记数法</li>
+          <li>如 $696000=6.96\times10^5$；$1269$ 亿 $=1.269\times10^{11}$</li>
+          <li>单位换算：百万 $=10^6$；$1$ 米 $=10^6$ 微米 $=10^9$ 纳米</li>
+          <li>近似数：按四舍五入取近似值，注意<b>精确度</b>（精确到某一位）；$1.8$ 与 $1.80$ 精确度不同</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp4">
+      <h3 class="sec-title">2.4　混合运算与巧算</h3>
+      <div class="card">
+        <div class="card-title">有理数的混合运算顺序</div>
+        <ul>
+          <li>（1）<b>先乘方，后乘除，最后加减</b></li>
+          <li>（2）<b>同级运算，从左至右进行</b>（加减同级、乘除同级）</li>
+          <li>（3）<b>如有括号，先做括号内的运算</b>，按小括号、中括号、大括号依次进行</li>
+          <li>（4）绝对值符号内的算式也要先算（如 $|{-3}+1|=|{-2}|=2$）</li>
+          <li><b>运算一般步骤</b>：① 审题定顺序（先乘方 → 再乘除 → 后加减、先括号内）；② 分步计算，每一步写清依据；③ 检查符号与结果</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">混合运算的注意事项（易错点）</div>
+        <ul>
+          <li><b>乘方符号</b>：负数的偶次幂为正、奇次幂为负；$(-a)^n$ 与 $-a^n$ 不同——$(-2)^4=16$，而 $-2^4=-16$（括号决定符号是否参与乘方）</li>
+          <li><b>0 不能作除数</b>；除以一个数等于乘这个数的倒数（除法<b>没有</b>结合律、分配律，不能乱拆）</li>
+          <li>乘除混合：先把除法统一成乘法（除以一个数 $=$ 乘它的倒数），再数负因数的个数定符号（奇数个负号得负、偶数个得正），最后约分</li>
+          <li>去括号变号：括号前是"$-$"号，去掉括号后每一项都变号；括号前有数要分配律乘每一项</li>
+          <li>分数与小数同时出现时先统一形式；带分数可拆成"整数 + 真分数"分别运算</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">混合运算的巧算技巧（培优）</div>
+        <ul>
+          <li><b>凑整</b>：把相加得整数的数先结合（如 $3.7+(-1.8)+6.3=10+(-1.8)=8.2$）</li>
+          <li><b>相反数先消</b>：互为相反数的数先结合得 0；能"抵消"的先抵消</li>
+          <li><b>同分母先结合</b>：分数加减先把同分母或易通分的结合；带分数拆成整数与分数两部分分别相加</li>
+          <li><b>乘法分配律正用</b>：$a(b+c)=ab+ac$；<b>逆用（提公因数）</b>：$ab+ac=a(b+c)$，如 $\dfrac{2}{3}\times7+\dfrac{1}{3}\times7=7\times\left(\dfrac{2}{3}+\dfrac{1}{3}\right)=7$</li>
+          <li><b>除法化乘法</b>：除以一个数先变成乘它的倒数再约分，避免分数除法的错误</li>
+          <li><b>换元（整体思想）</b>：把相同的一串数看成一个整体替换，简化长式计算（培优）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">巧算（培优）</div>
+        <ul>
+          <li><b>裂项相消</b>三类公式：
+            <br>① $\dfrac{1}{n(n+1)}=\dfrac{1}{n}-\dfrac{1}{n+1}$
+            <br>② $\dfrac{1}{n(n+k)}=\dfrac{1}{k}\left(\dfrac{1}{n}-\dfrac{1}{n+k}\right)$
+            <br>③ $\dfrac{1}{(2n-1)(2n+1)}=\dfrac{1}{2}\left(\dfrac{1}{2n-1}-\dfrac{1}{2n+1}\right)$（相邻奇数项，可推广 $\dfrac{k}{n(n+k)}=\dfrac{1}{n}-\dfrac{1}{n+k}$）</li>
+          <li><b>倒序相加</b>（高斯求和）：把正写和与倒写和相加得到常数列，如 $1+2+\cdots+n=\dfrac{n(n+1)}{2}$</li>
+          <li><b>分组求和</b>：把正负交替的项两两结合（如 $1-2+3-4+\cdots+99-100=(-1)\times50=-50$）</li>
+          <li><b>24 点</b>：用加、减、乘、除（可含乘方）把 4 个数各用一次凑成 24</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 题目 ==================== -->
+    <div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 有理数加法</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-25)+(-35)$　（2）$(-12)+(+3)$　（3）$(-2.8)+(+2.8)$　（4）$0+(-7)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-60$　（2）$-9$　（3）$0$（互为相反数）　（4）$-7$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$\dfrac{1}{2}+\dfrac{1}{3}$　（2）$\left(-\dfrac{2}{3}\right)+\dfrac{1}{6}$　（3）$(-4)+4$　（4）$2.4+(-3.5)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$\dfrac{5}{6}$　（2）$-\dfrac{1}{2}$　（3）$0$　（4）$-1.1$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 加法运算律</h3>
+      <div class="card"><div class="card-title">例2</div>
+        <div class="example"><div class="ex-body">计算（用运算律简便计算）：<br>（1）$0.36+(-7.4)+0.3+(-0.6)+0.64$<br>（2）$-4.2+5.7+(-8.7)+4.2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$(0.36+0.64)+[(-7.4)+0.3+(-0.6)]=1+(-7.7)=-6.7$<br>（2）$(-4.2+4.2)+(5.7-8.7)=-3$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2</div>
+        <div class="example"><div class="ex-body">计算：$-\dfrac{4}{5}+\dfrac{5}{6}+\dfrac{2}{3}-\dfrac{1}{2}$（提示：先统一为加法，再凑整）</div>
+        <details class="answer"><summary>答案</summary><div class="ans">统一为加法并通分：$-\dfrac{24}{30}+\dfrac{25}{30}+\dfrac{20}{30}-\dfrac{15}{30}=\dfrac{6}{30}=\dfrac{1}{5}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 减法与加减混合</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-12)-(+8)$　（2）$(-7)-(-6)$　（3）$0-(-3)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-20$　（2）$-1$　（3）$3$（减去负数等于加上它的相反数）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$\dfrac{3}{4}-\dfrac{1}{2}$　（2）$(-8)-\left(-\dfrac{1}{4}\right)$　（3）$2.5-(-3.5)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$\dfrac{1}{4}$　（2）$-\dfrac{31}{4}$　（3）$6$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2</div>
+        <div class="example"><div class="ex-body">计算：$(-4.2)+5.7-8.4+10$（加减混合）</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$(-4.2-8.4)+(5.7+10)=-12.6+15.7=3.1$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$-2.4+3.5-4.6+3.5$　（2）$1-\dfrac{4}{5}+\dfrac{5}{6}+\dfrac{2}{3}-\dfrac{1}{2}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$(-2.4-4.6)+(3.5+3.5)=-7+7=0$　（2）$1+\dfrac{1}{5}=\dfrac{6}{5}$（统一成和式再凑）</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q4">
+      <h3 class="sec-title">题目 · 加减应用题</h3>
+      <div class="card"><div class="card-title">例3</div>
+        <div class="example"><div class="ex-body">救援队驾冲锋舟沿一条东西方向的河流营救，约定向东为正，当天航行记录（单位：千米）：$18,\ -9,\ 7,\ -14,\ -6,\ 13,\ -6,\ -8$。<br>（1）最终 $B$ 地在 $A$ 地的东面还是西面？相距多少千米？<br>（2）若冲锋舟每千米耗油 0.5 升，油箱容量 30 升，途中至少需要补充多少升油？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$18-9+7-14-6+13-6-8=-5$，在 $A$ 地西面 5 千米。<br>（2）总路程 $=18+9+7+14+6+13+6+8=81$，耗油 $81\times0.5=40.5$ 升，需补充 $40.5-30=10.5$ 升</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例4</div>
+        <div class="example"><div class="ex-body">甲、乙两商场上半年经营情况（"+"盈利、"−"亏本，单位：百万元）：</div>
+        <div class="ex-body">甲：$+0.8,\ +0.6,\ +0.5,\ -0.2,\ +0.4,\ +1.2$　乙：$+1.3,\ +0.4,\ +0.6,\ +0.5,\ +0.3,\ +0.9$<br>（1）三月份乙商场比甲商场多盈利多少？<br>（2）六月份甲商场比乙商场多盈利多少？<br>（3）两商场上半年平均每月各盈亏多少？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$0.6-0.5=0.1$ 百万元　（2）$1.2-0.9=0.3$ 百万元　（3）甲平均 $(0.8+0.6+0.5-0.2+0.4+1.2)\div6=0.55$；乙平均 $(1.3+0.4+0.6+0.5+0.3+0.9)\div6\approx0.67$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变3</div>
+        <div class="example"><div class="ex-body">足球守门员练习折返跑，从球门位置出发，向前记正、返回记负，记录（米）：$+5,\ -3,\ +7,\ -6,\ +12,\ -10,\ +1$。<br>（1）守门员是否回到原来的位置？<br>（2）离开球门最远是多少米？<br>（3）一共走了多少路程？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$5-3+7-6+12-10+1=6\neq0$，未回到原位<br>（2）逐次累计 $5,2,9,3,15,5,6$，最远 15 米<br>（3）$5+3+7+6+12+10+1=44$ 米</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变4</div>
+        <div class="example"><div class="ex-body">小王以每股 25 元买进某股票 1000 股，一周每日收盘涨跌（元）：周一 $+1.5$，周二 $-0.5$，周三 $+2.0$，周四 $-0.8$，周五 $+0.8$。<br>（1）周二收盘每股多少元？<br>（2）周内最高价、最低价分别是多少？<br>（3）若买卖均付成交金额 0.5% 的交易费，周五全部卖出，收益如何？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$25+1.5-0.5=26$ 元　（2）每日 $26.5,26,28,27.2,28$，最高 28 元、最低 26 元<br>（3）卖出 $28\times1000=28000$ 元，买入费 $25\times1000\times0.5\%=125$，卖出费 $28000\times0.5\%=140$，收益 $=3000-125-140=2735$ 元</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q5">
+      <h3 class="sec-title">题目 · 乘法与倒数</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-5)\times(-2)$　（2）$\left(-\dfrac{3}{4}\right)\times(-20)$　（3）$(-0.75)\times(-0.4)\times1$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$10$　（2）$15$　（3）$0.3$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-6)\times\left(-\dfrac{1}{2}\right)$　（2）$\left(-99\dfrac{7}{9}\right)\times36$　（3）$(-0.75)\times(-20\%)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$3$　（2）$\left(-100+\dfrac{2}{9}\right)\times36=-3600+8=-3592$（分配律）　（3）$0.15$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（倒数）</div>
+        <div class="example"><div class="ex-body">写出下列各数的相反数、绝对值、倒数：$1,\ -1,\ \dfrac{1}{3},\ -\dfrac{1}{3},\ 5,\ -5,\ \dfrac{2}{3},\ -\dfrac{2}{3}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">倒数为：$1,\ -1,\ 3,\ -3,\ \dfrac{1}{5},\ -\dfrac{1}{5},\ \dfrac{3}{2},\ -\dfrac{3}{2}$；0 没有倒数</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2（填表）</div>
+        <div class="example"><div class="ex-body">填表（以 $-\dfrac{2}{3}$、$0.75$ 为例）：原数、原数的相反数、原数的绝对值、原数的倒数。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$-\dfrac{2}{3}$：相反数 $\dfrac{2}{3}$、绝对值 $\dfrac{2}{3}$、倒数 $-\dfrac{3}{2}$；$0.75$：相反数 $-0.75$、绝对值 $0.75$、倒数 $\dfrac{4}{3}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q6">
+      <h3 class="sec-title">题目 · 有理数除法</h3>
+      <div class="card"><div class="card-title">例3</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-18)\div6$　（2）$(-63)\div(-7)$　（3）$1\div(-9)$　（4）$0\div(-8)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-3$　（2）$9$　（3）$-\dfrac{1}{9}$　（4）$0$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变3</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$\dfrac{3}{4}\div\left(-\dfrac{1}{2}\right)$　（2）$(-6.5)\div0.13$　（3）$\left(-\dfrac{6}{5}\right)\div\left(-\dfrac{2}{5}\right)$　（4）$0\div(-9)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-\dfrac{3}{2}$　（2）$-50$　（3）$3$　（4）$0$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q7">
+      <h3 class="sec-title">题目 · 乘方</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">（1）在 $(-2)^3$ 中，底数是 ____，计算结果为 ____；<br>（2）计算：$(-3)^3=$ ____，$3^4=$ ____，$(-3)^4=$ ____；<br>（3）说一说 $(-2)^2$ 与 $-2^2$、$(-2)^3$ 与 $-2^3$ 的区别。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）底数 $-2$，结果 $-8$　（2）$-27,\ 81,\ 81$　（3）$(-2)^2=4$ 而 $-2^2=-4$；$(-2)^3=-8$ 而 $-2^3=-8$（符号位置不同）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">（1）$(-2)^3,\ -2^2,\ -(-2),\ |-2|$ 中负数的个数是 ____；<br>（2）下列各式中不相等的是（　　）<br>A. $(-3)^2$ 与 $-3^2$　B. $(-3)^2$ 与 $3^2$　C. $(-2)^3$ 与 $-2^3$　D. $|-2|^3$ 与 $|-2^3|$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）2 个（$-8$ 与 $-4$）　（2）A（$9$ 与 $-9$ 不相等）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（乘方混合）</div>
+        <div class="example"><div class="ex-body">计算：$(-3)^3\div2\dfrac{1}{2}\times\left(-\dfrac{1}{3}\right)^2+4-2^2\times\left(-\dfrac{1}{2}\right)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$=-27\times\dfrac{2}{5}\times\dfrac{1}{9}+4+2=-\dfrac{6}{5}+6=\dfrac{24}{5}=4.8$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-1)^{10}\times2+(-2)^3\div4$　（2）$(-5)^3-3\times\left(-\dfrac{1}{2}\right)^4$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$1\times2+(-8)\div4=2-2=0$　（2）$-125-3\times\dfrac{1}{16}=-125\dfrac{3}{16}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q8">
+      <h3 class="sec-title">题目 · 科学记数法</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">（1）港珠澳大桥项目总投资 1269 亿元，用科学记数法表示为（　　）<br>A. $126.9\times10^8$　B. $1.269\times10^{11}$　C. $1.269\times10^{10}$　D. $0.1269\times10^{12}$<br>（2）用科学记数法表示或写出原数：$6.96\times10^4=$ ____；$-36000000=$ ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）B（$1269$ 亿 $=1.269\times10^{11}$）　（2）$69600$；$-3.6\times10^7$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">深圳市日均使用共享单车 2590000 人次，其中 2590000 用科学记数法表示为（　　）<br>A. $259\times10^4$　B. $25.9\times10^5$　C. $2.59\times10^6$　D. $0.259\times10^7$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">C</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q9">
+      <h3 class="sec-title">题目 · 有理数混合运算</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$7\times2.6+7\times1.5-4.1\times8$<br>（2）$(-3)^2+(-2)^2\times(-5)-(-1)^3$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$18.2+10.5-32.8=-4.1$　（2）$9+4\times(-5)-(-1)=9-20+1=-10$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-1)^{100}\times5+(-2)^4\div4$　（2）$-1^4-\left(1-0.5\right)\times\dfrac{1}{3}\times\left[2-(-3)^2\right]$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$5+4=9$　（2）$-1-\dfrac{1}{6}\times(2-9)=-1+\dfrac{7}{6}=\dfrac{1}{6}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q10">
+      <h3 class="sec-title">题目 · 24 点</h3>
+      <div class="card"><div class="card-title">例2</div>
+        <div class="example"><div class="ex-body">（1）有 4 个有理数 $3,\ 4,\ -6,\ 10$，运用规则写出两种结果 24 的算式；<br>（2）对于 $4$ 个有理数 $-2,\ 3,\ 4,\ 8$，多给你一种乘方运算，写出一个含乘方的算式使其结果为 24。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$(10-4)\times3-(-6)=24$；$4-10\times(-6)\div3=24$　（2）$4^2+8\times(3-2)=16+8=24$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2（扑克牌 24 点）</div>
+        <div class="example"><div class="ex-body">从一副扑克牌（去掉大小王）中任意抽 4 张，把牌面上的数用加、减、乘、除、乘方算出 24（每张牌必须且只能用一次）。若抽到的牌面是 1、3、4、6，请写出一个结果为 24 的算式。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$6\div\left(1-\dfrac{3}{4}\right)=6\div\dfrac{1}{4}=24$　（利用 $1-\dfrac{3}{4}=\dfrac{1}{4}$）</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q11">
+      <h3 class="sec-title">题目 · 裂项相消</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$\dfrac{1}{1\times2}+\dfrac{1}{2\times3}+\dfrac{1}{3\times4}+\cdots+\dfrac{1}{2017\times2018}$<br>（2）$\dfrac{2}{1\times3}+\dfrac{2}{3\times5}+\dfrac{2}{5\times7}+\cdots+\dfrac{2}{2017\times2019}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$1-\dfrac{1}{2018}=\dfrac{2017}{2018}$　（2）$1-\dfrac{1}{2019}=\dfrac{2018}{2019}$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">（1）计算：$\dfrac{1}{10\times13}+\dfrac{1}{13\times16}+\dfrac{1}{16\times19}$；<br>（2）求 $\dfrac{1}{1\times2}+\dfrac{1}{2\times3}+\cdots+\dfrac{1}{99\times100}$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$\dfrac{1}{3}\left(\dfrac{1}{10}-\dfrac{1}{19}\right)=\dfrac{3}{190}$　（2）$1-\dfrac{1}{100}=\dfrac{99}{100}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q12">
+      <h3 class="sec-title">题目 · 倒序相加</h3>
+      <div class="card"><div class="card-title">例2（高斯求和）</div>
+        <div class="example"><div class="ex-body">阅读材料：高斯计算 $1+2+\cdots+100$ 用"倒序相加"：设 $S=1+2+\cdots+100$，则 $S=100+99+\cdots+1$，两式相加得 $2S=100\times101$，故 $S=5050$。<br>（1）用倒序相加法计算 $1+2+\cdots+200$；<br>（2）猜想 $1+2+\cdots+n=$ ____；<br>（3）计算 $101+102+\cdots+2018$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$\dfrac{200\times201}{2}=20100$　（2）$\dfrac{n(n+1)}{2}$　（3）$\dfrac{2018\times2019}{2}-\dfrac{100\times101}{2}=2032121$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2</div>
+        <div class="example"><div class="ex-body">计算：$\dfrac12+\dfrac13+\dfrac23+\dfrac14+\dfrac24+\dfrac34+\cdots+\dfrac{1}{60}+\dfrac{2}{60}+\cdots+\dfrac{59}{60}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">每行（分母为 $k$）的和：$\dfrac1k+\dfrac2k+\cdots+\dfrac{k-1}{k}=\dfrac{k-1}{2}$；原式 $=\dfrac{1+2+\cdots+59}{2}=\dfrac{59\times60\div2}{2}=885$</div></details></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

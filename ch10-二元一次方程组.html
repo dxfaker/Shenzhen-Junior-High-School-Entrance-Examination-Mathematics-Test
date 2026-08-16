@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第十章 二元一次方程组 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sb-title">第十章 二元一次方程组</div>
+    <div class="sb-sub">初一春季 · 人教</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp1">概念</a>
+      <a class="sb-item" href="#kp2">消元与解法</a>
+      <a class="sb-item" href="#kp3">列方程组解应用</a>
+      <a class="sb-item" href="#kp4">三元一次方程组</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">概念与验证解</a>
+      <a class="sb-item" href="#q2">代入消元</a>
+      <a class="sb-item" href="#q3">加减消元</a>
+      <a class="sb-item" href="#q4">实际应用</a>
+      <a class="sb-item" href="#q5">三元一次方程组</a>
+    </div>
+    <div class="sb-group"><a class="sb-item" href="index.html">← 返回目录</a></div>
+  </nav>
+
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一春季 / 第十章 二元一次方程组</div>
+    <h1 class="chapter-title">第十章　二元一次方程组</h1>
+    <p class="chapter-intro">设两个未知数列方程组表示问题中的相等关系，通过"消元"（代入、加减）转化为一元一次方程求解。</p>
+
+    <section class="block" id="kp1">
+      <h3 class="sec-title">10.1　二元一次方程组的概念</h3>
+      <div class="card">
+        <div class="card-title">二元一次方程（组）</div>
+        <ul>
+          <li><b>二元一次方程：含有两个未知数，并且含有未知数的式子都是整式、含有未知数的项的次数都是 1 的方程</b>（如 $x+y=6$、$2x+y=8$）</li>
+          <li><b>二元一次方程组：把两个（或几个）二元一次方程合在一起，就组成一个二元一次方程组</b>，如 $\begin{cases}x+y=6\\2x+y=8\end{cases}$</li>
+          <li>二元一次方程组的两个方程中，同一个未知数表示同一个量（如两个方程中的 $y$ 都表示同一含义）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">如何判断二元一次方程（组）</div>
+        <ul>
+          <li>判断二元一次方程的三个标准：① 含有<b>两个</b>未知数；② 含未知数的式子都是<b>整式</b>（分母不含字母）；③ 含未知数的<b>项的次数都是 1</b></li>
+          <li>易错点：$xy=6$ 中含 $xy$ 项的次数是 2（不是二元一次）；$x^2+y=3$ 中 $x^2$ 次数是 2；$\dfrac{1}{x}+y=2$ 中 $\dfrac{1}{x}$ 不是整式</li>
+          <li>判断二元一次方程组：两个方程合起来含两个未知数、含未知数的项的次数都是 1（注意：方程个数不一定是 2 个，个数不限，但至少 2 个）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">二元一次方程的解与方程组的解</div>
+        <ul>
+          <li><b>二元一次方程的解：使二元一次方程两边的值相等的两个未知数的值</b>（一个二元一次方程一般有无数个解）</li>
+          <li><b>二元一次方程组的解：二元一次方程组中两个方程的公共解</b>（同时满足两个方程，记作 $\begin{cases}x=2\\y=4\end{cases}$）</li>
+          <li>检验一组数是否是方程组的解：把 $x,y$ 的值同时代入两个方程，看是否都满足</li>
+          <li>求二元一次方程的特殊解（如正整数解、自然数解）：先用一个未知数表示另一个，再按范围逐一尝试</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp2">
+      <h3 class="sec-title">10.2　消元——解二元一次方程组</h3>
+      <div class="card">
+        <div class="card-title">消元思想</div>
+        <ul>
+          <li><b>消元思想：把未知数的个数由多化少、逐一解决，把二元一次方程组转化为一元一次方程求解</b></li>
+          <li>化二元为一元是核心：由"二元"消去一个未知数得"一元"方程，解出后回代求另一个未知数</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">代入消元法</div>
+        <ul>
+          <li><b>代入消元法（代入法）</b>：把方程组中一个方程的一个未知数用含另一个未知数的式子表示出来，再代入另一个方程，实现消元</li>
+          <li>步骤：① 从系数较简单（未知数系数为 $\pm1$）的方程中，把一个未知数用含另一个未知数的式子表示（如由 $x-y=3$ 得 $x=y+3$）；② 代入另一个方程，得到一元一次方程；③ 解一元一次方程求出一个未知数；④ 把求出的值代入变形式（或原方程），求出另一个未知数；⑤ 写出方程组的解</li>
+          <li>注意：变形式只能代入<b>另一个</b>方程（不能代入原方程本身）；最后要写成 $\begin{cases}x=\dots\\y=\dots\end{cases}$ 的形式</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">加减消元法</div>
+        <ul>
+          <li><b>加减消元法（加减法）</b>：两个方程中同一个未知数的系数相等或互为相反数时，将两个方程相减或相加，消去这个未知数</li>
+          <li>步骤：① 找同一个未知数，若系数相等则<b>相减</b>、互为相反数则<b>相加</b>，消去该未知数；② 若系数既不等也不相反，先把某个方程（或两个方程）两边同乘适当的数，使某个未知数的系数相等或互为相反数；③ 解所得一元一次方程；④ 回代求另一个未知数；⑤ 写出解</li>
+          <li>方法选择：某未知数系数为 $\pm1$ → 用代入法简便；系数相等/互为相反数 → 用加减法；系数成倍数 → 先扩大再加减</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">含参数的方程组（培优）</div>
+        <ul>
+          <li><b>已知解求参数</b>：把已知的 $x,y$ 代入方程组，转化为关于参数的方程（组）求解</li>
+          <li><b>已知解的关系求参数</b>：先解方程组（用参数表示 $x,y$），再由 $x,y$ 满足的条件（如 $x+y=0$）列方程求参数</li>
+          <li><b>同解问题</b>：两个方程组有相同的解 → 把不含参数的方程组合成方程组解出 $x,y$，再代入含参数方程求参数</li>
+          <li>整体思想：有些问题不直接解方程组，而是把 $x+y$、$x-y$ 等看作整体整体代入或整体相加减</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp3">
+      <h3 class="sec-title">10.3　实际问题与二元一次方程组</h3>
+      <div class="card">
+        <div class="card-title">列二元一次方程组解应用题</div>
+        <ul>
+          <li><b>一般步骤</b>：① 审题，找两个相等关系；② 设两个未知数；③ 根据两个相等关系列两个方程，组成方程组；④ 解方程组；⑤ 检验（是否符合方程组，是否符合实际意义）；⑥ 作答</li>
+          <li>关键：把实际问题中的<b>相等关系</b>转化为方程；通常一个问题有"总量关系"和"部分与部分关系"两个相等关系</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">常见应用题类型</div>
+        <ul>
+          <li><b>鸡兔同笼型</b>：头数（总数）+ 足数（总量），设两个未知数列两个方程</li>
+          <li><b>行程问题</b>：路程=速度×时间；相遇（路程和=总路程）、追及（路程差）、顺逆水（顺水速=静水速+水速，逆水速=静水速-水速）</li>
+          <li><b>工程问题</b>：工作量=工作效率×工作时间；总量为 1 时，各部分效率和为 1</li>
+          <li><b>数字问题</b>：两位数 $=10a+b$；一个两位数，十位与个位数字交换后为 $10b+a$</li>
+          <li><b>调配与配套</b>：调配后数量关系变化；配套问题按比例关系列方程</li>
+          <li><b>方案问题</b>：多方案比较，设未知数列方程组后分类比较</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp4">
+      <h3 class="sec-title">10.4　三元一次方程组的解法</h3>
+      <div class="card">
+        <div class="card-title">三元一次方程组</div>
+        <ul>
+          <li><b>三元一次方程：含有三个未知数，且含未知数的式子都是整式、含未知数的项的次数都是 1 的方程</b>；三个这样的方程合在一起组成三元一次方程组</li>
+          <li><b>解法：先用代入法或加减法消去一个未知数，转化为二元一次方程组，再转化为一元一次方程</b>（消元思想逐级降元：三元 → 二元 → 一元）</li>
+          <li>解三元一次方程组的常见策略：① 先消去系数最简单（或已含某个未知数只出现在一个方程中）的未知数；② 用加减消元先消去某个未知数，得到关于另外两个未知数的二元一次方程组</li>
+          <li>注意：三元一次方程组的解是三个未知数的值组成的（$x,\ y,\ z$ 三者的取值）</li>
+        </ul>
+      </div>
+    </section>
+
+<div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 概念与验证解</h3>
+      <div class="card"><div class="card-title">例（判断方程类型）</div>
+        <div class="example"><div class="ex-body">下列各式中，是二元一次方程的是（填序号）：<br>① $x+y=5$　② $x^2+y=3$　③ $xy=6$　④ $2x=3$　⑤ $\dfrac{1}{x}+y=2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">①（② $x^2$ 次数 2；③ $xy$ 项次数 2；④ 一元；⑤ 分母含字母不是整式）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">判断 $\begin{cases}x=2\\y=4\end{cases}$ 是不是方程组 $\begin{cases}x+y=6\\2x+y=8\end{cases}$ 的解。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">是（$2+4=6$，$2\times2+4=8$，同时满足两个方程）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（已知解求参）</div>
+        <div class="example"><div class="ex-body">若 $\begin{cases}x=2\\y=1\end{cases}$ 是方程组 $\begin{cases}ax+by=7\\x+by=3\end{cases}$ 的解，求 $a,b$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">代入：$2a+b=7$，$2+b=3\Rightarrow b=1$，$2a+1=7\Rightarrow a=3$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式2（已知解求参）</div>
+        <div class="example"><div class="ex-body">若 $\begin{cases}x=3\\y=-2\end{cases}$ 是方程组 $\begin{cases}ax+y=7\\2x-by=10\end{cases}$ 的解，求 $a,b$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">代入：$3a-2=7\Rightarrow a=3$；$6+2b=10\Rightarrow b=2$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 代入消元</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">用代入法解方程组：$\begin{cases}x-y=3\\3x-8y=14\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">由① $x=y+3$ 代入②：$3(y+3)-8y=14\Rightarrow y=-1$，$x=2$。解为 $\begin{cases}x=2\\y=-1\end{cases}$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">用代入法解：$\begin{cases}2x-y=5\\3x+4y=2\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$y=2x-5$ 代入②：$3x+4(2x-5)=2\Rightarrow 11x=22\Rightarrow x=2,\ y=-1$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式2</div>
+        <div class="example"><div class="ex-body">用代入法解：$\begin{cases}y=x+3\\7x+5y=9\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$7x+5(x+3)=9\Rightarrow 12x=-6\Rightarrow x=-\dfrac{1}{2},\ y=\dfrac{5}{2}$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式3</div>
+        <div class="example"><div class="ex-body">用代入法解：$\begin{cases}2x+3y=-5\\x-2y=1\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">由② $x=1+2y$ 代入①：$2(1+2y)+3y=-5\Rightarrow 7y=-7\Rightarrow y=-1,\ x=-1$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 加减消元</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">用加减法解方程组：$\begin{cases}3x+4y=16\\5x-6y=33\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">①×3、②×2 得 $\begin{cases}9x+12y=48\\10x-12y=66\end{cases}$，相加 $19x=114\Rightarrow x=6$，$y=-\dfrac{1}{2}$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（选简便法）</div>
+        <div class="example"><div class="ex-body">解方程组：$\begin{cases}x+2y=9\\3x-2y=-1\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">相加消 $y$：$4x=8\Rightarrow x=2$，$y=\dfrac{7}{2}$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式2（加减法）</div>
+        <div class="example"><div class="ex-body">用加减法解：$\begin{cases}3x-2y=4\\2x+3y=7\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">①×3、②×2：$\begin{cases}9x-6y=12\\4x+6y=14\end{cases}$，相加 $13x=26\Rightarrow x=2,\ y=1$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式3（先化简再解）</div>
+        <div class="example"><div class="ex-body">解方程组：$\begin{cases}\dfrac{x}{2}-\dfrac{y}{3}=1\\\dfrac{x}{3}+\dfrac{y}{2}=2\end{cases}$（提示：先去掉分母）</div>
+        <details class="answer"><summary>答案</summary><div class="ans">去分母：$\begin{cases}3x-2y=6\\2x+3y=12\end{cases}$；①×3、②×2：$9x-6y=18,\ 4x+6y=24$，相加 $13x=42\Rightarrow x=\dfrac{42}{13}$，$y=\dfrac{24}{13}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q5">
+      <h3 class="sec-title">题目 · 三元一次方程组</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">解三元一次方程组：$\begin{cases}x+y+z=6\\x-y=2\\x-z=1\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">由② $y=x-2$，③ $z=x-1$，代入①：$x+(x-2)+(x-1)=6\Rightarrow 3x=9\Rightarrow x=3,\ y=1,\ z=2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">解方程组：$\begin{cases}x+y=5\\y+z=7\\x+z=6\end{cases}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">三式相加：$2(x+y+z)=18\Rightarrow x+y+z=9$；减①得 $z=4$、减②得 $x=2$、减③得 $y=3$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q4">
+      <h3 class="sec-title">题目 · 实际应用</h3>
+      <div class="card"><div class="card-title">例（鸡兔同笼）</div>
+        <div class="example"><div class="ex-body">鸡兔同笼，上有 35 个头、下有 94 只脚，问鸡兔各几只？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设鸡 $x$、兔 $y$：$\begin{cases}x+y=35\\2x+4y=94\end{cases}\Rightarrow x=23,\ y=12$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（购物）</div>
+        <div class="example"><div class="ex-body">买 2 个笔记本和 3 支笔共 14 元，买 3 个笔记本和 2 支笔共 16 元，求笔记本、笔单价。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设笔记本 $x$、笔 $y$：$\begin{cases}2x+3y=14\\3x+2y=16\end{cases}\Rightarrow x=4,\ y=2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（行程·顺逆水）</div>
+        <div class="example"><div class="ex-body">船顺流航行每小时 20 km、逆流每小时 16 km，求静水速度和水流速度。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设静水 $x$、水速 $y$：$\begin{cases}x+y=20\\x-y=16\end{cases}\Rightarrow x=18,\ y=2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（调配/工程）</div>
+        <div class="example"><div class="ex-body">某车间 28 人生产螺栓和螺母，每人每天产螺栓 12 个或螺母 18 个，1 螺栓配 2 螺母成套，怎样安排人数刚好配套？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设 $x$ 人螺栓、$y$ 人螺母：$\begin{cases}x+y=28\\2\times12x=18y\end{cases}\Rightarrow x=12,\ y=16$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（面积划分）</div>
+        <div class="example"><div class="ex-body">长 200 m、宽 100 m 的长方形土地分成两块，分别种甲、乙两种作物。单位面积产量甲:乙 $=1:2$，要使甲、乙总产量之比为 $3:4$，应怎样划分（求两块地的宽）？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设甲地块宽 $x$、乙地块宽 $y$（长都是 100 m）：$\begin{cases}x+y=200\\100x\times1:100y\times2=3:4\end{cases}\Rightarrow 4x=6y$；由 $x+y=200,\ x=1.5y$ 得 $y=80,\ x=120$ m</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（两类商品价格）</div>
+        <div class="example"><div class="ex-body">买 2 件甲商品和 3 件乙商品共 230 元，买 3 件甲商品和 2 件乙商品共 220 元，求甲、乙商品单价。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设甲 $x$、乙 $y$：$\begin{cases}2x+3y=230\\3x+2y=220\end{cases}\Rightarrow 5x+5y=450\Rightarrow x+y=90$；$3(2x+3y)-2(3x+2y)=690-440\Rightarrow 5y=250\Rightarrow y=50,\ x=40$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（演出服租赁）</div>
+        <div class="example"><div class="ex-body">5 名男生和 3 名女生租演出服共 190 元，11 名男生和 12 名女生共 580 元。每套男、女生演出服的租费各是多少？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设男 $x$、女 $y$：$\begin{cases}5x+3y=190\\11x+12y=580\end{cases}$；①×4：$20x+12y=760$，减②得 $9x=180\Rightarrow x=20,\ y=30$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例（缆车票）</div>
+        <div class="example"><div class="ex-body">20 名成员买缆车票共花 1180 元，往返票 80 元/张、单程票 45 元/张，各买了多少张？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设往返 $x$ 张、单程 $y$ 张：$\begin{cases}x+y=20\\80x+45y=1180\end{cases}$；由 $16x+9y=236$，$y=20-x$ 代入：$16x+9(20-x)=236\Rightarrow x=8,\ y=12$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（账目判断）</div>
+        <div class="example"><div class="ex-body">某超市账目：某天卖 39 支牙刷和 21 盒牙膏收入 396 元；另一天以同样价格卖 52 支牙刷和 28 盒牙膏收入 518 元。这个记录是否有误？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设牙刷 $x$、牙膏 $y$：$39x+21y=396\Rightarrow 13x+7y=132$；$52x+28y=518\Rightarrow 13x+7y=129.5$。两式矛盾，记录有误</div></details></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

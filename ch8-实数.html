@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第八章 实数 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sb-title">第八章 实数</div>
+    <div class="sb-sub">初一春季 · 人教</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp1">平方根与算术平方根</a>
+      <a class="sb-item" href="#kp2">立方根</a>
+      <a class="sb-item" href="#kp3">无理数与实数</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">求平方根与算术平方根</a>
+      <a class="sb-item" href="#q2">概念辨析</a>
+      <a class="sb-item" href="#q3">立方根</a>
+      <a class="sb-item" href="#q4">估算与比较</a>
+      <a class="sb-item" href="#q5">无理数与实数</a>
+      <a class="sb-item" href="#q6">实数运算与应用</a>
+    </div>
+    <div class="sb-group"><a class="sb-item" href="index.html">← 返回目录</a></div>
+  </nav>
+
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一春季 / 第八章 实数</div>
+    <h1 class="chapter-title">第八章　实数</h1>
+    <p class="chapter-intro">通过开平方、开立方认识无理数，把数的范围从有理数扩充到实数，实现实数与数轴上点的一一对应。</p>
+
+    <section class="block" id="kp1">
+      <h3 class="sec-title">8.1　平方根</h3>
+      <div class="card">
+        <div class="card-title">平方根</div>
+        <ul>
+          <li><b>一般地，如果一个数 $x$ 的平方等于 $a$，即 $x^2=a$，那么这个数 $x$ 叫作 $a$ 的平方根（或二次方根）</b>，如 $\pm3$ 是 9 的平方根，记作 $\pm\sqrt{9}=\pm3$</li>
+          <li><b>求一个数的平方根的运算，叫作开平方</b>；平方与开平方互为逆运算（由这种互逆关系可以求一个数的平方根）</li>
+          <li><b>正数有两个平方根，它们互为相反数</b>；0 的平方根是 0；<b>负数没有平方根</b>（任何一个数的平方都不是负数）</li>
+          <li>正数 $a$ 的平方根记作 $\pm\sqrt{a}$；其中正的平方根 $\sqrt{a}$ 叫<b>算术平方根</b>，负的平方根记 $ -\sqrt{a}$</li>
+          <li>只有当 $a\ge0$ 时，$\sqrt{a}$ 才有意义；$a&lt;0$ 时 $\sqrt{a}$ 没有意义（$a$ 叫被开方数）</li>
+          <li>$\sqrt{a^2}=|a|$；$(\sqrt{a})^2=a\ (a\ge0)$；$\sqrt{0}=0$</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">算术平方根的性质</div>
+        <ul>
+          <li><b>被开方数越大，对应的算术平方根就越大</b>（对任意正数都成立），由此可比较两个含根号数的大小：$\sqrt{3}&lt;\sqrt{5}$</li>
+          <li>$\sqrt{a}$ 中 $a$ 叫被开方数，必须 $a\ge0$（双重非负：$a\ge0$ 且 $\sqrt{a}\ge0$）</li>
+          <li>常见平方数与算术平方根要熟记：$1^2=1,\ 2^2=4,\ 3^2=9,\ \dots,\ 13^2=169$</li>
+          <li>完全平方数的算术平方根是整数（$\sqrt{64}=8$）；非完全平方数的算术平方根是无理数（$\sqrt{2},\sqrt{3},\sqrt{5}$ 等）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">用夹逼法估算算术平方根</div>
+        <ul>
+          <li>用"夹逼"逐步逼近：因为 $1^2&lt;2&lt;2^2$，所以 $1&lt;\sqrt{2}&lt;2$；再由 $1.4^2&lt;2&lt;1.5^2$ 得 $1.4&lt;\sqrt{2}&lt;1.5$，逐次逼近得 $\sqrt{2}\approx1.414213\cdots$</li>
+          <li>$\sqrt{2}$ 是<b>无限不循环小数</b>；很多正有理数的算术平方根（$\sqrt{3},\sqrt{5},\sqrt{6}$ 等）都是无限不循环小数</li>
+          <li>实际问题中常用计算器求算术平方根（或其近似值），如 $\sqrt{2}\approx1.414$（保留三位小数）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">利用平方根解方程（培优）</div>
+        <ul>
+          <li>形如 $x^2=a\ (a\ge0)$ 的方程：$x=\pm\sqrt{a}$；形如 $(x+m)^2=a$：$x+m=\pm\sqrt{a}$，即 $x=-m\pm\sqrt{a}$</li>
+          <li>形如 $9x^2=4$：先化系数为 1 得 $x^2=\dfrac{4}{9}$，再开方 $x=\pm\dfrac{2}{3}$</li>
+          <li>注意：由 $x^2=a$ 得 $x=\pm\sqrt{a}$（两个解），但算术平方根 $\sqrt{a}$ 只有一个（正的那个）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp2">
+      <h3 class="sec-title">8.2　立方根</h3>
+      <div class="card">
+        <div class="card-title">立方根</div>
+        <ul>
+          <li><b>一般地，如果一个数 $x$ 的立方等于 $a$，即 $x^3=a$，那么这个数 $x$ 叫作 $a$ 的立方根（或三次方根）</b>，记作 $\sqrt[3]{a}$，读作"三次根号 $a$"，其中 $a$ 叫被开方数，$3$ 是根指数</li>
+          <li><b>求一个数的立方根的运算，叫作开立方</b>；开立方与立方互为逆运算</li>
+          <li><b>正数的立方根是正数，负数的立方根是负数，0 的立方根是 0</b>（任何数都有唯一的立方根）</li>
+          <li>根指数"3"不能省略；$\sqrt[3]{a}$ 中被开方数 $a$ 可以是任意实数（与平方根不同）</li>
+          <li>$\sqrt[3]{-a}=-\sqrt[3]{a}$；$(\sqrt[3]{a})^3=a$；$\sqrt[3]{a^3}=a$</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">平方根与立方根的区别</div>
+        <ul>
+          <li><b>个数</b>：正数有两个平方根（互为相反数）；任何数只有一个立方根（正数正、负数负、0 得 0）</li>
+          <li><b>被开方数范围</b>：$\sqrt{a}$ 要求 $a\ge0$；$\sqrt[3]{a}$ 中 $a$ 可为任意实数</li>
+          <li>负数没有平方根，但<b>负数有立方根</b>（$-8$ 的立方根是 $-2$）</li>
+          <li>结果符号：平方根"$\pm$"成对出现；立方根符号与被开方数相同</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">利用立方根解方程</div>
+        <ul>
+          <li>形如 $x^3=a$：$x=\sqrt[3]{a}$（唯一解，符号与 $a$ 相同）</li>
+          <li>形如 $(x+1)^3=8$：$x+1=\sqrt[3]{8}=2$，$x=1$；形如 $x^3-3=\dfrac{3}{8}$：先移项再开立方</li>
+          <li>常见立方数要熟记：$2^3=8,\ 3^3=27,\ 4^3=64,\ 5^3=125,\ 6^3=216,\ 7^3=343,\ 8^3=512,\ 9^3=729$</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp3">
+      <h3 class="sec-title">8.3　实数及其简单运算</h3>
+      <div class="card">
+        <div class="card-title">无理数与实数</div>
+        <ul>
+          <li><b>任何一个有理数都可以写成有限小数或无限循环小数的形式；反过来，任何有限小数或无限循环小数也都是有理数</b></li>
+          <li><b>无限不循环小数叫作无理数</b>（如 $\sqrt{2},\ -\sqrt{5},\ \sqrt[3]{2},\ \sqrt[3]{3},\ \pi$）</li>
+          <li>无理数也有正负之分：$\sqrt{2},\sqrt[3]{3},\pi$ 是正无理数，$-\sqrt{2},-\pi$ 是负无理数</li>
+          <li><b>有理数和无理数统称实数</b></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">实数的分类</div>
+        <ul>
+          <li>按定义分：$$\text{实数}\begin{cases}\text{有理数}\begin{cases}\text{正有理数}\\0\\\text{负有理数}\end{cases}\\\text{无理数}\begin{cases}\text{正无理数}\\\text{负无理数}\end{cases}\end{cases}$$</li>
+          <li>按正负分：$$\text{实数}\begin{cases}\text{正实数}\\0\\\text{负实数}\end{cases}$$</li>
+          <li>无理数的常见类型：① 开方开不尽的数（$\sqrt{2},\sqrt[3]{3}$）；② 含 $\pi$ 的式子（$\pi,\ 2\pi,\ \dfrac{\pi}{2}$）；③ 构造的无限不循环小数（如 $0.1010010001\cdots$）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">实数与数轴</div>
+        <ul>
+          <li><b>实数与数轴上的点是一一对应的</b>：每一个实数都可以用数轴上的一个点表示，反过来数轴上的每一个点都表示一个实数</li>
+          <li>数轴上的任意两点，<b>右边的点表示的实数总比左边的点表示的实数大</b>；实数的大小比较与有理数类似</li>
+          <li>在数轴上表示 $\sqrt{2}$：以原点为圆心、单位正方形对角线长为半径画弧，与数轴的交点即为 $\sqrt{2}$（负半轴交点为 $-\sqrt{2}$）</li>
+        </ul>
+        <div class="stat-fig">
+<svg width="380" height="170" viewBox="0 0 380 170" xmlns="http://www.w3.org/2000/svg">
+  <line x1="40" y1="140" x2="350" y2="140" stroke="#333" stroke-width="1.3"/>
+  <polygon points="350,136 362,140 350,144" fill="#333"/>
+  <line x1="80" y1="135" x2="80" y2="145" stroke="#333" stroke-width="1.2"/>
+  <text x="80" y="158" font-size="12" text-anchor="middle" fill="#333">0</text>
+  <line x1="160" y1="135" x2="160" y2="145" stroke="#333" stroke-width="1.2"/>
+  <text x="160" y="158" font-size="12" text-anchor="middle" fill="#333">1</text>
+  <line x1="240" y1="135" x2="240" y2="145" stroke="#333" stroke-width="1.2"/>
+  <text x="240" y="158" font-size="12" text-anchor="middle" fill="#333">2</text>
+  <text x="193" y="158" font-size="12" text-anchor="middle" fill="#333">√2</text>
+  <rect x="80" y="60" width="80" height="80" fill="#fff" stroke="#333" stroke-width="1.2"/>
+  <text x="120" y="113" font-size="11" text-anchor="middle" fill="#333">1</text>
+  <text x="88" y="96" font-size="11" fill="#333">1</text>
+  <line x1="80" y1="140" x2="160" y2="60" stroke="#333" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <polyline points="160.0,60.0 164.1,64.3 167.9,68.8 171.5,73.5 174.9,78.4 178.0,83.4 180.8,88.6 183.4,94.0 185.6,99.5 187.6,105.0 189.3,110.7 190.7,116.5 191.7,122.3 192.5,128.2 193.0,134.1 193.1,140.0" fill="none" stroke="#333" stroke-width="1.6"/>
+  <circle cx="193.1" cy="140" r="3.5" fill="#222"/>
+</svg>
+          <div class="stat-cap">在数轴上表示 √2：以原点为圆心、单位正方形对角线长为半径画弧</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">实数的性质与运算</div>
+        <ul>
+          <li><b>相反数</b>：$a$ 的相反数是 $-a$（$a$ 为任意实数），如 $\sqrt{2}$ 的相反数是 $-\sqrt{2}$</li>
+          <li><b>绝对值</b>：$|a|=\begin{cases}a&(a&gt;0)\\0&(a=0)\\-a&(a&lt;0)\end{cases}$；$|\sqrt{3}-2|=2-\sqrt{3}$（因为 $\sqrt{3}&lt;2$）</li>
+          <li><b>倒数</b>：$a$ 与 $\dfrac{1}{a}$ 互为倒数（$a\ne0$），如 $\sqrt{2}$ 的倒数是 $\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}$</li>
+          <li>实数之间可以加、减、乘、除（除数不为 0）、乘方；<b>正数和 0 可以开平方，任意实数可以开立方</b></li>
+          <li><b>有理数的运算法则与运算律对实数同样适用</b>：如 $3\sqrt{3}+2\sqrt{3}=(3+2)\sqrt{3}=5\sqrt{3}$（同类根式合并）</li>
+          <li>运算结果中的根号要化成最简形式（被开方数不含能开得尽方的因数，如 $\sqrt{8}=2\sqrt{2}$）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">实数的近似计算与比较大小</div>
+        <ul>
+          <li>近似计算：先用比要求精确度多一位的近似有限小数代替无理数，再计算，最后四舍五入（或"去尾法"），如 $\sqrt{5}-\sqrt{7}\approx2.236-2.646=-0.41$</li>
+          <li>比较两个无理数：① 平方（或立方）比较：$\sqrt{3}$ 与 $\sqrt{5}$ → $3&lt;5$，$\sqrt{3}&lt;\sqrt{5}$；② 与整数比较：$\sqrt{2}\approx1.414$，$1&lt;\sqrt{2}&lt;2$</li>
+          <li>估算无理数的整数部分：如 $\sqrt{7}$ 在 2 与 3 之间（$2^2=4&lt;7&lt;3^2=9$），整数部分是 2</li>
+          <li>$\sqrt{2}$ 不是有理数（反证法：设 $\sqrt{2}=\dfrac{p}{q}$（$p,q$ 互质），两边平方得 $p^2=2q^2$，推出 $p,q$ 都为偶数矛盾）</li>
+        </ul>
+      </div>
+    </section>
+
+<div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 求平方根与算术平方根</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">求下列各数的平方根与算术平方根：<br>（1）$64$　（2）$\dfrac{9}{100}$　（3）$0.01$　（4）$(-4)^2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）平方根 $\pm8$，算术平方根 $8$　（2）$\pm\dfrac{3}{10}$，$\dfrac{3}{10}$　（3）$\pm0.1$，$0.1$　（4）$(-4)^2=16$，平方根 $\pm4$，算术平方根 $4$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">求下列各式的值：$\sqrt{36}$，$-\sqrt{0.64}$，$\pm\sqrt{\dfrac{16}{9}}$，$\sqrt{(-3)^2}$，$(\sqrt{5})^2$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$6$；$-0.8$；$\pm\dfrac{4}{3}$；$3$；$5$（注意 $\sqrt{a^2}=|a|$）</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">变式（规律）</div>
+        <div class="example"><div class="ex-body">（1）求 $(\sqrt{0})^2,\ (\sqrt{4})^2,\ (\sqrt{9})^2,\ (\sqrt{25})^2,\ (\sqrt{36})^2$，对任意非负数 $a$，$(\sqrt{a})^2=$ ____；<br>（2）求 $\sqrt{0^2},\ \sqrt{2^2},\ \sqrt{(-3)^2},\ \sqrt{5^2},\ \sqrt{(-6)^2}$，对任意数 $a$，$\sqrt{a^2}=$ ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$(\sqrt a)^2=a$（$a\ge0$）　（2）$\sqrt{a^2}=|a|$</div></details></div>
+      </div></section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 概念辨析</h3>
+      <div class="card"><div class="card-title">判断题</div>
+        <div class="example"><div class="ex-body">判断正误：<br>（1）$\sqrt{5}$ 是 5 的一个平方根　（2）$(-3)^2$ 的算术平方根是 $-3$<br>（3）$\sqrt{4}$ 的平方根是 $\pm2$　（4）0 的平方根与算术平方根都是 0</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）√　（2）×（应是 3）　（3）×（$\sqrt4=2$，2 的平方根是 $\pm\sqrt2$）　（4）√</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">解方程</div>
+        <div class="example"><div class="ex-body">求下列各式中 $x$ 的值：<br>（1）$x^2-100=0$　（2）$25x^2=36$　（3）$(x+2)^2=0.49$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$x=\pm10$　（2）$x=\pm\dfrac{6}{5}$　（3）$x+2=\pm0.7\Rightarrow x=-1.3$ 或 $-2.7$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 立方根</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">求下列各式的值：$\sqrt[3]{343}$，$\sqrt[3]{-64}$，$\sqrt[3]{\dfrac{125}{27}}$，$-\sqrt[3]{-0.001}$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$7$；$-4$；$\dfrac{5}{3}$；$0.1$（$-\sqrt[3]{-0.001}=\sqrt[3]{0.001}$）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">求 $x$：<br>（1）$x^3=-0.064$　（2）$(x+1)^3=8$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$x=-0.4$　（2）$x+1=2\Rightarrow x=1$</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">变式2（求值与规律）</div>
+        <div class="example"><div class="ex-body">（1）求 $-\sqrt[3]{0.125}$、$-\sqrt[3]{729}$、$\sqrt[3]{\dfrac{7}{8}-1}$ 的值；<br>（2）求 $(\sqrt[3]{0})^3,\ (\sqrt[3]{8})^3,\ (\sqrt[3]{-27})^3$，对任意数 $a$，$(\sqrt[3]{a})^3=$ ____；$\sqrt[3]{a^3}=$ ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-\sqrt[3]{0.125}=-0.5$；$-\sqrt[3]{729}=-9$；$\sqrt[3]{\dfrac{7}{8}-1}=\sqrt[3]{-\dfrac{1}{8}}=-\dfrac{1}{2}$<br>（2）$(\sqrt[3]{a})^3=a$，$\sqrt[3]{a^3}=a$（对任意实数 $a$）</div></details></div>
+      </div></section>
+
+    <section class="block" id="q4">
+      <h3 class="sec-title">题目 · 估算与比较</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">（1）$\sqrt{5}$ 介于哪两个相邻整数之间？$\sqrt{26}$ 呢？<br>（2）比较大小：$\sqrt{65}$ 与 8；$\sqrt{33}$ 与 $\sqrt{22}$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$2\lt \sqrt5\lt 3$；$5\lt \sqrt{26}\lt 6$　（2）$64\lt 65\lt 81$，$8\lt \sqrt{65}\lt 9$，故 $\sqrt{65}\lt 8$？不对——$8^2=64\lt 65$，故 $\sqrt{65}\gt 8$；$\sqrt{33}\gt \sqrt{22}$</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">变式（立方根比较）</div>
+        <div class="example"><div class="ex-body">比较大小：<br>（1）$\sqrt[3]{7}$ 与 2　（2）$\sqrt[3]{9}$ 与 2.5　（3）$-\sqrt[3]{3}$ 与 $-\sqrt[3]{2}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$2^3=8\gt7$，$\sqrt[3]{7}\lt2$　（2）$2.5^3=15.625\gt9$，$\sqrt[3]{9}\lt2.5$　（3）$-\sqrt[3]{3}\lt-\sqrt[3]{2}$（两个负数绝对值大的反而小）</div></details></div>
+      </div></section>
+
+    <section class="block" id="q5">
+      <h3 class="sec-title">题目 · 无理数与实数</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">在 $0.23,\ \sqrt{2},\ -\dfrac{1}{3},\ \pi,\ 3.14,\ \sqrt[3]{8},\ 0$ 中：无理数有 ____；有理数有 ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">无理数：$\sqrt2,\ \pi$；有理数：$0.23,\ -\dfrac{1}{3},\ 3.14,\ \sqrt[3]8,\ 0$（$\sqrt[3]8=2$）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式</div>
+        <div class="example"><div class="ex-body">写出所有符合下列条件的数：<br>（1）小于 $\sqrt{37}$ 的所有正整数；<br>（2）大于 $-\sqrt{10}$ 且小于 $\sqrt{10}$ 的所有整数；<br>（3）绝对值小于 $\sqrt{6}$ 的所有整数。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$1,2,3,4,5,6$　（2）$-3,-2,-1,0,1,2,3$　（3）$-2,-1,0,1,2$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q6">
+      <h3 class="sec-title">题目 · 实数运算与应用</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$\sqrt{2}(\sqrt{2}+2)$　（2）$\sqrt{3}\left(\sqrt{3}+\dfrac{1}{\sqrt{3}}\right)$　（3）$|3-\pi|$　（4）$\sqrt{(3-\pi)^2}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$2+2\sqrt2$　（2）$4$　（3）$\pi-3$　（4）$|3-\pi|=\pi-3$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（实际应用）</div>
+        <div class="example"><div class="ex-body">一块面积为 400 cm² 的正方形纸片，能否裁出一块长宽比为 $3:2$、面积为 300 cm² 的长方形纸片？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设长 $3x$、宽 $2x$：$6x^2=300\Rightarrow x=\sqrt{50}$，长 $3\sqrt{50}\gt 21$ cm，而正方形边长仅 $20$ cm，故裁不出</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">变式2（摆钟）</div>
+        <div class="example"><div class="ex-body">摆钟自由摆动一个来回的时间 $t=2\pi\sqrt{\dfrac{l}{g}}$（$l$ 为钟摆长度）。当 $l=0.25$ m，$\pi$ 取 3.14，$g=9.8$ m/s² 时，摆动一个来回的时间是多少秒？（结果保留两位小数）</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$t=2\times3.14\times\sqrt{\dfrac{0.25}{9.8}}\approx6.28\times0.1597\approx1.00$ s</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式3（面积与边长倍数）</div>
+        <div class="example"><div class="ex-body">一个正方形的面积扩大为原来的 4 倍，边长变为原来的几倍？扩大为 9 倍呢？$n$ 倍呢？正方体体积扩大 8 倍，棱长变为原来的几倍？27 倍呢？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">面积 $n$ 倍 → 边长 $\sqrt{n}$ 倍（4 倍→2 倍，9 倍→3 倍）；体积 $n$ 倍 → 棱长 $\sqrt[3]{n}$ 倍（8 倍→2 倍，27 倍→3 倍）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式4（实数运算）</div>
+        <div class="example"><div class="ex-body">求下列各数的相反数与绝对值：$\sqrt{13}$、$-\sqrt{7}$、$-\dfrac{\pi}{2}$、$1.4-\sqrt2$、$\dfrac{\sqrt5-1}{2}$、$0$；<br>计算：$2\sqrt5-3\sqrt5$；$3\sqrt3-|1-3\sqrt3|$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">相反数：$-\sqrt{13},\ \sqrt7,\ \dfrac\pi2,\ \sqrt2-1.4,\ \dfrac{1-\sqrt5}{2},\ 0$；绝对值：$\sqrt{13},\ \sqrt7,\ \dfrac\pi2,\ \sqrt2-1.4,\ \dfrac{\sqrt5-1}{2},\ 0$<br>$2\sqrt5-3\sqrt5=-\sqrt5$；$3\sqrt3-|1-3\sqrt3|=3\sqrt3-(3\sqrt3-1)=1$</div></details></div>
+      </div></section>
+  </main>
+</div>
+</body>
+</html>

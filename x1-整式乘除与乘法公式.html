@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>初一暑假 · 整式的乘除与乘法公式 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sb-title">初一暑假 · 整式乘除与乘法公式</div>
+    <div class="sb-sub">初一暑假 · 人教八上</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp1">幂运算</a>
+      <a class="sb-item" href="#kp2">整式的乘除</a>
+      <a class="sb-item" href="#kp3">平方差公式</a>
+      <a class="sb-item" href="#kp4">完全平方公式与配方</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">幂运算</a>
+      <a class="sb-item" href="#q2">整式乘除</a>
+      <a class="sb-item" href="#q3">平方差公式</a>
+      <a class="sb-item" href="#q4">完全平方与配方</a>
+    </div>
+    <div class="sb-group"><a class="sb-item" href="index.html">← 返回目录</a></div>
+  </nav>
+
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一暑假 / 整式的乘除与乘法公式</div>
+    <h1 class="chapter-title">初一暑假 · 整式的乘除与乘法公式</h1>
+    <p class="chapter-intro">整数指数幂的运算性质、整式乘除法则与两个乘法公式（平方差、完全平方）及其逆用、变形、配方法。</p>
+
+    <section class="block" id="kp1">
+      <h3 class="sec-title">幂运算</h3>
+      <div class="card">
+        <div class="card-title">幂的运算性质</div>
+        <ul>
+          <li><b>同底数幂的乘法</b>：同底数幂相乘，底数不变，指数相加，$a^m\cdot a^n=a^{m+n}$；推广到三个及以上：$a^m\cdot a^n\cdot a^p=a^{m+n+p}$</li>
+          <li><b>幂的乘方</b>：底数不变，指数相乘，$(a^m)^n=a^{mn}$</li>
+          <li><b>积的乘方</b>：把积的每一个因式分别乘方，再把所得的幂相乘，$(ab)^n=a^n b^n$</li>
+          <li><b>同底数幂的除法</b>：底数不变，指数相减，$a^m\div a^n=a^{m-n}\ (m\gt n)$</li>
+          <li><b>零指数</b>：任何一个非零数的 0 次幂都等于 1，$a^0=1\ (a\neq0)$</li>
+          <li><b>负整数指数</b>：任何不等于零的数 $-p$（$p$ 为正整数）次幂，等于这个数 $p$ 次幂的倒数，$a^{-p}=\dfrac{1}{a^p}\ (a\neq0)$</li>
+          <li>逆用：$a^{m+n}=a^m\cdot a^n$；$a^{mn}=(a^m)^n$；$a^nb^n=(ab)^n$</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">幂的运算注意事项</div>
+        <ul>
+          <li>运算性质中，<b>底数 $a\neq0$</b>（尤其是除法、零指数、负指数）；指数 $m,n$ 是整数</li>
+          <li>不要混淆：$a^m\cdot a^n=a^{m+n}$（<b>相加</b>）与 $(a^m)^n=a^{mn}$（<b>相乘</b>）</li>
+          <li>先定符号：$(-x^2)^3=-x^6$（奇次幂得负），$(-2a^2b)^2=4a^4b^2$（偶次幂得正，系数也乘方）</li>
+          <li>底数可以是多项式：$(x-y)^2\cdot(x-y)^5=(x-y)^7$（把 $x-y$ 看作一个整体）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">底数互为相反数的幂的转化</div>
+        <ul>
+          <li>$(-a)^n=\begin{cases}a^n&(n\text{ 为偶数})\\-a^n&(n\text{ 为奇数})\end{cases}$（偶次幂得正、奇次幂得负）</li>
+          <li>常用转化：$(-a)^2=a^2$；$(a-b)^2=(b-a)^2$；$(a-b)^3=-(b-a)^3$</li>
+          <li>偶数次幂：$(a-b)^{2n}=(b-a)^{2n}$；奇数次幂：$(a-b)^{2n+1}=-(b-a)^{2n+1}$</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">幂的大小比较（培优）</div>
+        <ul>
+          <li><b>化同底数</b>：指数不同、底数相同时，指数越大值越大（$a\gt 1$ 时）</li>
+          <li><b>化同指数</b>：底数不同、指数相同时，化为同指数比较底数：如 $2^{30}$ 与 $3^{20}$ → $2^{30}=(2^3)^{10}=8^{10}$，$3^{20}=(3^2)^{10}=9^{10}$，故 $2^{30}\lt 3^{20}$</li>
+          <li>常用技巧：$a^{mn}=(a^m)^n=(a^n)^m$，把指数化为公倍数再比较</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">积的乘方逆用与科学记数法（小于 1 的数）</div>
+        <ul>
+          <li><b>积的乘方逆用</b>：$a^n b^n=(ab)^n$，用于简便计算，如 $2^{20}\times5^{20}=(2\times5)^{20}=10^{20}$；$0.125^{100}\times8^{100}=1$</li>
+          <li><b>科学记数法表示小于 1 的数</b>：$0.000001=10^{-6}$，$0.00000012=1.2\times10^{-7}$（第一个非零数字前有几个 0（含小数点前），指数就是负几）</li>
+          <li>$1$ 纳米 $=10^{-9}$ 米，$1$ 微米 $=10^{-6}$ 米</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp2">
+      <h3 class="sec-title">整式的乘除</h3>
+      <div class="card">
+        <div class="card-title">整式的乘除法则</div>
+        <ul>
+          <li><b>单项式 × 单项式</b>：把它们的系数、相同字母的幂分别相乘，其余字母连同它的指数不变，作为积的因式</li>
+          <li><b>单项式 × 多项式</b>：根据分配律，用单项式去乘多项式的每一项，再把所得的积相加，$m(a+b+c)=ma+mb+mc$</li>
+          <li><b>多项式 × 多项式</b>：先用一个多项式的每一项乘另一个多项式的每一项，再把所得的积相加，$(m+n)(a+b+c)=ma+mb+mc+na+nb+nc$</li>
+          <li><b>单项式 ÷ 单项式</b>：把系数、同底数幂分别相除，作为商的因式；只在被除式里含有的字母，连同指数作为商的因式</li>
+          <li><b>多项式 ÷ 单项式</b>：先把这个多项式的每一项除以这个单项式，再把所得的商相加</li>
+          <li>整式混合运算顺序：先乘方，再乘除，后加减，有括号先算括号内</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp3">
+      <h3 class="sec-title">平方差公式</h3>
+      <div class="card">
+        <div class="card-title">平方差公式</div>
+        <div class="eq-block">$$(a+b)(a-b)=a^2-b^2$$</div>
+        <ul>
+          <li>两个数的和乘以这两个数的差，等于这两个数的平方差（两个数可以是单项式或多项式）</li>
+          <li>口诀：两数和 × 两数差 =（相同项）² −（相反项）²</li>
+          <li>七种变形：① 位置变化 $(b+a)(b-a)$；② 符号变化 $(-a+b)(-a-b)$；③ 系数变化 $(2x+3y)(2x-3y)$；④ 指数变化；⑤ 增项变化 $(a+b+c)(a+b-c)=(a+b)^2-c^2$；⑥ 连用公式变化；⑦ 其他</li>
+          <li>逆用：$a^2-b^2=(a+b)(a-b)$（用于因式分解与简便计算）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp4">
+      <h3 class="sec-title">完全平方公式与配方</h3>
+      <div class="card">
+        <div class="card-title">完全平方公式</div>
+        <div class="eq-block">$$(a\pm b)^2=a^2\pm2ab+b^2$$</div>
+        <ul>
+          <li>口诀：首平方、尾平方，二倍乘积放中央</li>
+          <li>常见形式：$(-a-b)^2=(a+b)^2$；$(-a+b)^2=(a-b)^2$</li>
+          <li>变形：$a^2+b^2=(a+b)^2-2ab=(a-b)^2+2ab$</li>
+          <li>变形：$(a+b)^2-(a-b)^2=4ab$；$(a+b)^2+(a-b)^2=2(a^2+b^2)$</li>
+          <li><b>配方法</b>：根据其中两项配凑出第三项（可配中间项，也可配首尾项），把一个式子配成完全平方式</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">乘法公式的几何意义</div>
+        <ul>
+          <li><b>平方差公式的几何意义</b>：用边长为 $a$ 的正方形剪去边长为 $b$ 的小正方形（面积 $a^2-b^2$），把剩余部分剪拼成一个长为 $a+b$、宽为 $a-b$ 的长方形（面积 $(a+b)(a-b)$），两者面积相等，故 $(a+b)(a-b)=a^2-b^2$</li>
+          <li><b>完全平方公式的几何意义</b>：边长为 $a+b$ 的大正方形可分成边长为 $a$、$b$ 的两个正方形和两个长宽为 $a,b$ 的长方形，故 $(a+b)^2=a^2+2ab+b^2$；$(a-b)^2$ 同理（在大正方形中去掉两块 $ab$ 长方形再补回一个小 $b^2$）</li>
+          <li>几何意义说明：乘法公式可以<b>由面积相等（守恒）建立等量关系加以证明</b>，也便于记忆</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 幂运算</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$a^3\cdot a^2\cdot a$　（2）$(x-y)^2\cdot(x-y)^5$　（3）$(-x^2)^3$　（4）$(-2a^2b)^2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$a^6$　（2）$(x-y)^7$　（3）$-x^6$　（4）$4a^4b^2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（逆用）</div>
+        <div class="example"><div class="ex-body">（1）已知 $10^m=4,\ 10^n=5$，求 $10^{m+n}$、$10^{m-n}$；<br>（2）已知 $2^x=3$，求 $4^x$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$10^{m+n}=4\times5=20$；$10^{m-n}=\dfrac{4}{5}$　（2）$4^x=(2^2)^x=(2^x)^2=9$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3（零负指数）</div>
+        <div class="example"><div class="ex-body">若 $(2x+1)^0=1$，则 $x$ 的取值范围是 ____；计算 $(-2)^{-2}$、$\left(\dfrac{1}{2}\right)^{-1}$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$x\neq-\dfrac{1}{2}$；$(-2)^{-2}=\dfrac{1}{4}$，$\left(\dfrac{1}{2}\right)^{-1}=2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例4（比大小）</div>
+        <div class="example"><div class="ex-body">比较 $16^{25}$ 与 $2^{90}$ 的大小；$2^{100}$ 与 $3^{75}$ 的大小。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$16^{25}=(2^4)^{25}=2^{100}\gt 2^{90}$；$2^{100}=(2^4)^{25}=16^{25}$，$3^{75}=(3^3)^{25}=27^{25}$，故 $2^{100}\lt 3^{75}$</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">变2（已知幂求值）</div>
+        <div class="example"><div class="ex-body">（1）已知 $a^m=2,\ a^n=3$，求 $a^{m+n}$、$a^{2m}$；<br>（2）已知 $2^x=3$，求 $8^x$、$2^{x+2}$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$a^{m+n}=2\times3=6$；$a^{2m}=(a^m)^2=4$　（2）$8^x=(2^3)^x=(2^x)^3=27$；$2^{x+2}=2^x\times4=12$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3（逆运算求值）</div>
+        <div class="example"><div class="ex-body">已知 $10^m=4,\ 10^n=5$，求 $10^{m+n+2}$ 的值。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$10^{m+n+2}=10^m\times10^n\times10^2=4\times5\times100=2000$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变6（比大小）</div>
+        <div class="example"><div class="ex-body">（1）比较 $2^{99}$、$4^{50}$、$8^{33}$ 的大小；<br>（2）已知 $a=81^{31}$，$b=27^{41}$，$c=9^{61}$，比较 $a,b,c$ 的大小。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$4^{50}=(2^2)^{50}=2^{100}$，$8^{33}=(2^3)^{33}=2^{99}$，故 $4^{50}\gt2^{99}=8^{33}$<br>（2）$a=3^{124},\ b=3^{123},\ c=3^{122}$，故 $a\gt b\gt c$</div></details></div>
+      </div></section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 整式乘除</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$(-2a^2b)\cdot(3a^3b^2)$　（2）$(3x^2-2x+1)\cdot(-2x)$　（3）$(3x-1)(2x+1)$　（4）$6a^4\div3a^2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-6a^5b^3$　（2）$-6x^3+4x^2-2x$　（3）$6x^2+x-1$　（4）$2a^2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（求参）</div>
+        <div class="example"><div class="ex-body">若 $(x-2)(x+3)=x^2+mx+n$，求 $m,n$；若乘积中不含 $x$ 的一次项，求常数 $a$：$(x+a)(x+3)$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$(x-2)(x+3)=x^2+x-6$，故 $m=1,\ n=-6$；$(x+a)(x+3)=x^2+(a+3)x+3a$，不含一次项则 $a+3=0\Rightarrow a=-3$</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">变1（整式乘除）</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$3x^2y\cdot(-2xy^3)$　（2）$(-6a^2b^2)\div(2ab)$　（3）$(27x^3-15x^2+3x)\div3x$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-6x^3y^4$　（2）$-3ab$　（3）$9x^2-5x+1$</div></details></div>
+      </div></section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 平方差公式</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">（1）判断能否用平方差公式：$(2a+3b)(2a-3b)$ 能/否？$(2a+3b)(3b-2a)$ 呢？<br>（2）计算：$30.1\times29.9$；$101\times99$；$123^2-122\times124$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）前者能 $=4a^2-9b^2$；后者不能（相同项与相反项颠倒）<br>（2）$30.1\times29.9=(30+0.1)(30-0.1)=899.99$；$101\times99=9999$；$123^2-122\times124=123^2-(123-1)(123+1)=1$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（逆用）</div>
+        <div class="example"><div class="ex-body">已知 $a-b=12$，$a+b=6$，求 $a^2-b^2$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$a^2-b^2=(a+b)(a-b)=6\times12=72$</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">例5（平方差变式）</div>
+        <div class="example"><div class="ex-body">（1）已知 $m^2-n^2=12$，$m-n=2$，求 $m+n$；<br>（2）已知 $a^2-b^2=12$，$a-b=-3$，求 $a+b$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$(m+n)(m-n)=12\Rightarrow m+n=6$　（2）$(a+b)(a-b)=12\Rightarrow a+b=-4$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变5（平方差求值）</div>
+        <div class="example"><div class="ex-body">已知 $2a+b=3$，$2a-b=-1$，求 $4a^2-b^2$ 的值。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$4a^2-b^2=(2a+b)(2a-b)=3\times(-1)=-3$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变7（简便计算）</div>
+        <div class="example"><div class="ex-body">计算：<br>（1）$123^2-122\times124$　（2）$899\times901+1$　（3）$\dfrac{2012}{2011\times2013+1}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$123^2-(123-1)(123+1)=1$　（2）$(900-1)(900+1)+1=810000$　（3）分母 $=(2012-1)(2012+1)+1=2012^2$，原式 $=\dfrac{1}{2012}$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例7（逆用连加）</div>
+        <div class="example"><div class="ex-body">计算：$10^2-9^2+8^2-7^2+6^2-5^2+4^2-3^2+2^2-1^2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$(10-9)(10+9)+(8-7)(8+7)+\cdots+(2-1)(2+1)=19+15+11+7+3=55$</div></details></div>
+      </div></section>
+
+    <section class="block" id="q4">
+      <h3 class="sec-title">题目 · 完全平方与配方</h3>
+      <div class="card"><div class="card-title">例</div>
+        <div class="example"><div class="ex-body">（1）计算：$(2x+3)^2$，$(-2a+3)^2$，$105^2$；<br>（2）已知 $a+b=7,\ ab=2$，求 $a^2+b^2$、$(a-b)^2$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$4x^2+12x+9$；$4a^2-12a+9$；$11025$<br>（2）$a^2+b^2=(a+b)^2-2ab=49-4=45$；$(a-b)^2=(a+b)^2-4ab=41$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（配方求参）</div>
+        <div class="example"><div class="ex-body">（1）$x^2+kx+9$ 是完全平方式，则 $k=$ ____；<br>（2）若 $x^2+y^2-2x+4y+5=0$，求 $x+y$；<br>（3）求 $x^2+y^2-2x+4y+5$ 的最小值。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$k=\pm6$　（2）配方 $(x-1)^2+(y+2)^2=0$，$x=1,\ y=-2$，$x+y=-1$　（3）配方 $(x-1)^2+(y+2)^2\ge0$，最小值为 0</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变式（隐含乘积 $a+\frac1a$）</div>
+        <div class="example"><div class="ex-body">已知 $a+\dfrac{1}{a}=3$，求 $a^2+\dfrac{1}{a^2}$ 的值。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$a^2+\dfrac{1}{a^2}=\left(a+\dfrac{1}{a}\right)^2-2=9-2=7$</div></details></div>
+      </div>
+          <div class="card"><div class="card-title">例（完全平方变形）</div>
+        <div class="example"><div class="ex-body">（1）已知 $(a+b)^2=16$，$(a-b)^2=4$，求 $a^2+b^2$ 与 $ab$；<br>（2）已知 $a+b=7,\ ab=2$，求 $a^2+b^2$。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$a^2+b^2=\dfrac{(a+b)^2+(a-b)^2}{2}=10$；$ab=\dfrac{(a+b)^2-(a-b)^2}{4}=3$<br>（2）$a^2+b^2=(a+b)^2-2ab=49-4=45$</div></details></div>
+      </div></section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第五章 一元一次方程 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sb-title">第五章 一元一次方程</div>
+    <div class="sb-sub">初一秋季 · 人教 + 培优拓展</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp1">方程与等式的性质</a>
+      <a class="sb-item" href="#kp2">解方程五步与含参</a>
+      <a class="sb-item" href="#kp3">列方程解应用题</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">概念与等式性质</a>
+      <a class="sb-item" href="#q2">解法：移项去括号</a>
+      <a class="sb-item" href="#q3">解法：去分母</a>
+      <a class="sb-item" href="#q4">含参方程</a>
+      <a class="sb-item" href="#q5">经济问题</a>
+      <a class="sb-item" href="#q6">调配与配套</a>
+      <a class="sb-item" href="#q7">行程与航行</a>
+      <a class="sb-item" href="#q8">计费与方案</a>
+      <a class="sb-item" href="#q9">数字与日历</a>
+    </div>
+    <div class="sb-group"><a class="sb-item" href="index.html">← 返回目录</a></div>
+  </nav>
+
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一秋季 / 第五章 一元一次方程</div>
+    <h1 class="chapter-title">第五章　一元一次方程</h1>
+    <p class="chapter-intro">方程是含未知数的等式，是描述相等关系的数学模型。本章学习一元一次方程的概念、解法（去分母→去括号→移项→合并→系数化 1）及各类实际应用。</p>
+
+    <section class="block" id="kp1">
+      <h3 class="sec-title">5.1　方程与一元一次方程</h3>
+      <div class="card">
+        <div class="card-title">方程与一元一次方程</div>
+        <ul>
+          <li><b>先设出字母表示未知数，然后根据问题中的相等关系，列出一个含有未知数的等式，这样的等式叫作方程</b></li>
+          <li><b>使方程左、右两边的值相等的未知数的值，叫作方程的解</b>；求方程的解的过程，叫作解方程</li>
+          <li><b>只含有一个未知数，且含未知数的式子都是整式、未知数的次数都是 1，这样的方程叫作一元一次方程</b></li>
+          <li>一元一次方程的标准形式：$ax+b=0\ (a\neq0)$</li>
+          <li>判断一元一次方程的三要素：① 一个未知数；② 未知数的次数都是 1；③ 是整式方程（分母不含未知数）</li>
+        </ul>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">等式的基本性质</div>
+        <ul>
+          <li>性质 1：等式两边同时加上或减去<b>同一个数或式子</b>，等式依然成立</li>
+          <li>性质 2：等式两边同时乘以同一个数，或除以同一个<b>不为 0</b> 的数（或式子），等式依然成立</li>
+          <li>由等式性质可推：若 $a=b$，则 $b=a$（对称性）；若 $a=b,\ b=c$，则 $a=c$（传递性）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp2">
+      <h3 class="sec-title">5.2　解一元一次方程</h3>
+      <div class="card">
+        <div class="card-title">移项法则</div>
+        <ul>
+          <li>方程的任何一项，都可以在<b>改变符号</b>以后，从方程的一边移到另一边，这种变形叫移项</li>
+          <li>通常把含未知数的项移到方程左边，常数项移到右边，使方程更接近 $ax=b$ 的形式</li>
+          <li>移项的依据是等式性质 1；移项必须<b>变号</b>（从等号一边到另一边才叫移项，同边移动不叫移项）</li>
+        </ul>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">解一元一次方程的一般步骤</div>
+        <table class="kf">
+          <tr><th>变形名称</th><th>具体做法</th><th>注意事项</th></tr>
+          <tr><td>去分母</td><td>方程两边都乘各分母的最小公倍数</td><td>不要漏乘不含分母的项；分子是整体，去分母后要加括号</td></tr>
+          <tr><td>去括号</td><td>先去小括号，再去中括号，最后去大括号</td><td>不要漏乘括号里面的项；不要弄错符号</td></tr>
+          <tr><td>移项</td><td>把含未知数的项移到一边，其他项移到另一边</td><td>移项要变号；不要丢项</td></tr>
+          <tr><td>合并同类项</td><td>化成 $ax=b\ (a\neq0)$ 的形式</td><td>字母及其指数不变</td></tr>
+          <tr><td>系数化为 1</td><td>方程两边都除以未知数的系数</td><td>不要把分子、分母写颠倒</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <div class="card-title">含参方程 $ax=b$ 的解的情况（培优）</div>
+        <ul>
+          <li>$a\neq0$：有唯一解 $x=\dfrac{b}{a}$</li>
+          <li>$a=0$ 且 $b\neq0$：无解</li>
+          <li>$a=0$ 且 $b=0$：有无数多解（解为任意数）</li>
+          <li>反之：若方程有唯一解，则 $a\neq0$；若方程无解，则 $a=0$ 且 $b\neq0$；若方程有无数多解，则 $a=0$ 且 $b=0$</li>
+          <li>正反两方向都成立，可用来根据方程解的情况求参数 $a,b$</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp3">
+      <h3 class="sec-title">5.3　列方程解应用题</h3>
+      <div class="card">
+        <div class="card-title">列方程解应用题的步骤</div>
+        <ul>
+          <li>（1）<b>审</b>：审题，分析题中已知什么、求什么，明确各数量之间的关系</li>
+          <li>（2）<b>设</b>：设未知数（一般求什么就设什么）</li>
+          <li>（3）<b>找</b>：找出能表示应用题全部意义的一个等量关系</li>
+          <li>（4）<b>列</b>：根据等量关系列出需要的代数式，进而列出方程</li>
+          <li>（5）<b>解</b>：解所列方程，求出未知数的值</li>
+          <li>（6）<b>答</b>：检验所求解是否符合题意，写出答案（含单位）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">商品销售中与打折销售相关的概念</div>
+        <ul>
+          <li><b>进价</b>（成本价）：购进商品的价格；<b>标价</b>（原价）：销售时标出的价格</li>
+          <li><b>售价</b>（成交价）：卖出商品的价格；<b>利润</b>：卖商品所得的盈利</li>
+          <li><b>利润率</b>：利润占进价的百分比；<b>打折</b>：打几折就是按原价的百分之几十（十分之几）卖出，如打 8 折 = 按原价 80%</li>
+          <li>关系式：利润 = 售价 − 进价；总利润 = 一件利润 × 销售量；利润率 = 利润 ÷ 进价 × 100%</li>
+          <li>标价 = 进价 ×（1 + 期望利润率）；售价 = 标价 × 折扣</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">数字与图表问题（培优）</div>
+        <ul>
+          <li><b>多位数字表示</b>：两位数（十位 $a$、个位 $b$）$=10a+b$；三位数（百位 $a$、十位 $b$、个位 $c$）$=100a+10b+c$</li>
+          <li><b>偶数</b> $=2k$，<b>奇数</b> $=2k+1$（$k$ 为整数）</li>
+          <li><b>三个相邻整数</b>：设中间一个为 $a$，则为 $a-1,\ a,\ a+1$</li>
+          <li><b>日历问题</b>：横行相邻两数相差 1，竖列相邻两数相差 7；一个竖列上相邻 3 个数的和最小 24、最大 72，且一定是 3 的倍数</li>
+          <li>一月~十二月天数规律：31 天的 7 个月、30 天的 4 个月、二月平年 28 天闰年 29 天（日历日期取值有范围）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">调配与配套问题</div>
+        <ul>
+          <li><b>调配问题</b>：调动人数（或货物）后各部分数量变化，关键是分清<b>部分量、总量</b>及其关系，主要考虑"<b>总量不变</b>"</li>
+          <li><b>配套问题</b>：按一定的比例关系配套，关键是找出量与量之间的<b>比例关系</b>（如 1 个桌面配 4 条桌腿）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">行程问题（相遇、追及、航行、环形）</div>
+        <ul>
+          <li><b>基本关系式</b>：路程 = 速度 × 时间；速度 = 路程 ÷ 时间；时间 = 路程 ÷ 速度</li>
+          <li><b>相遇问题</b>：甲、乙的速度和 × 相遇时间 = 总路程；甲行的路程 + 乙行的路程 = 总路程</li>
+          <li><b>追及问题</b>：快的路程 − 慢的路程 = 原距（出发时两人的距离）</li>
+          <li><b>航行（飞行）问题</b>：顺水速 = 静水速 + 水速，逆水速 = 静水速 − 水速；顺风速 = 无风速 + 风速，逆风速 = 无风速 − 风速</li>
+          <li><b>环形问题</b>：同向同地出发，快的必须多跑一圈才能追上慢的（快者路程 = 慢者路程 + 一圈）；反向同地出发，两人首次相遇时路程和 = 一圈</li>
+        </ul>
+        <div class="stat-fig">
+<svg width="460" height="205" viewBox="0 0 460 205" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="24" font-size="13" fill="#222">相遇问题</text>
+  <line x1="40" y1="50" x2="400" y2="50" stroke="#333" stroke-width="1.3"/>
+  <polygon points="400,46 412,50 400,54" fill="#333"/>
+  <polygon points="40,46 28,50 40,54" fill="#333"/>
+  <circle cx="225" cy="50" r="3.5" fill="#222"/>
+  <text x="40" y="40" font-size="12.5" fill="#333">甲</text>
+  <text x="400" y="40" font-size="12.5" fill="#333">乙</text>
+  <text x="225" y="40" font-size="12.5" fill="#333">相遇点</text>
+  <text x="130" y="68" font-size="12" text-anchor="middle" fill="#333">v甲 · t</text>
+  <text x="312" y="68" font-size="12" text-anchor="middle" fill="#333">v乙 · t</text>
+  <line x1="40" y1="78" x2="225" y2="78" stroke="#bbb" stroke-width="0.8"/>
+  <line x1="225" y1="78" x2="400" y2="78" stroke="#bbb" stroke-width="0.8"/>
+  <text x="220" y="94" font-size="12" text-anchor="middle" fill="#333">总路程 S = (v甲 + v乙) · t</text>
+  <text x="20" y="128" font-size="13" fill="#222">追及问题</text>
+  <line x1="40" y1="142" x2="360" y2="142" stroke="#333" stroke-width="1.3"/>
+  <polygon points="360,138 372,142 360,146" fill="#333"/>
+  <line x1="130" y1="182" x2="360" y2="182" stroke="#333" stroke-width="1.3"/>
+  <polygon points="360,178 372,182 360,186" fill="#333"/>
+  <circle cx="360" cy="142" r="3.5" fill="#222"/>
+  <circle cx="360" cy="182" r="3.5" fill="#222"/>
+  <text x="40" y="132" font-size="12.5" fill="#333">甲(快)</text>
+  <text x="130" y="172" font-size="12.5" fill="#333">乙(慢)</text>
+  <text x="362" y="130" font-size="12.5" fill="#333">追及点</text>
+  <text x="362" y="172" font-size="12.5" fill="#333">追及点</text>
+  <text x="200" y="156" font-size="12" text-anchor="middle" fill="#333">v甲 · t</text>
+  <text x="245" y="199" font-size="12" text-anchor="middle" fill="#333">v乙 · t</text>
+  <line x1="40" y1="152" x2="40" y2="174" stroke="#bbb" stroke-width="0.8"/>
+  <line x1="130" y1="152" x2="130" y2="174" stroke="#bbb" stroke-width="0.8"/>
+  <text x="85" y="166" font-size="11.5" text-anchor="middle" fill="#333">原距</text>
+  <text x="180" y="166" font-size="11.5" fill="#333">v甲 t − v乙 t = 原距</text>
+</svg>
+          <div class="stat-cap">行程问题的线段图（数轴法）：相遇看路程和、追及看路程差</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">计费与方案选择问题（培优）</div>
+        <ul>
+          <li><b>分段计费</b>：水费、电费、出租车费分段累加，关键是找对每段的计费标准与范围</li>
+          <li><b>方案选择</b>：设未知数列出各方案的代数式，通过解方程（或比较）确定临界值，再讨论选择最佳方案</li>
+        </ul>
+      </div>
+    </section>
+
+<div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 概念与等式性质</h3>
+      <div class="card"><div class="card-title">例1</div>
+        <div class="example"><div class="ex-body">若 $a=b$，则下列说法正确的有（　　）个：<br>① $a-6=b-6$　② $7a=7b$　③ $a+x=b+x$　④ $\dfrac{a}{5}=\dfrac{b}{5}$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">4 个（都依据等式性质 1 或 2）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2</div>
+        <div class="example"><div class="ex-body">（1）下列各式中，是一元一次方程的是（填序号）：① $x-3y=1$　② $x^2+3=0$　③ $x-7$　④ $3x+1=7$<br>
+        （2）若 $(m-5)x=6$ 是关于 $x$ 的一元一次方程，则 $m$ 的取值范围是 ____；<br>
+        （3）若关于 $x$ 的方程 $2x^a+3=0$ 是一元一次方程，则 $a=$ ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）④（①二元、②二次、③不是等式）　（2）$m\neq5$　（3）$a=1$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3</div>
+        <div class="example"><div class="ex-body">（1）下列方程中，解是 $-2$ 的是（　　）　A. $x+2=0$　B. $4x=8$　C. $\dfrac{x}{2}=1$　D. $3x=6$<br>
+        （2）若关于 $x$ 的方程 $2x-m=x-2$ 的解是 $-3$，则 $m$ 的值是 ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）A　（2）$2(-3)-m=-3-2\Rightarrow -6-m=-5\Rightarrow m=-1$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 解法：移项与去括号</h3>
+      <div class="card"><div class="card-title">例1（移项）</div>
+        <div class="example"><div class="ex-body">解方程：$4x-7=x+14$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$4x-x=14+7\Rightarrow 3x=21\Rightarrow x=7$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1（移项）</div>
+        <div class="example"><div class="ex-body">解下列方程：<br>（1）$4-3x=6-x$　（2）$5x+6=3x+2$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-3x+x=6-4\Rightarrow -2x=2\Rightarrow x=-1$　（2）$5x-3x=2-6\Rightarrow 2x=-4\Rightarrow x=-2$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（去括号判断）</div>
+        <div class="example"><div class="ex-body">将方程 $6x-5(3+2x)=7$ 去括号，正确的是（　　）<br>A. $6x-15-10x=7$　B. $6x-15+10x=7$　C. $6x-15+2x=7$　D. $6x-5+2x=7$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">A（$5(3+2x)=15+10x$，括号前"－"各项变号）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3 / 变2（解方程）</div>
+        <div class="example"><div class="ex-body">解方程：<br>（1）$2(x+3)=5x$　（2）$4x+3(2x-3)=12-(x+4)$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$2x+6=5x\Rightarrow x=2$　（2）$4x+6x-9=12-x-4\Rightarrow 11x=17\Rightarrow x=\dfrac{17}{11}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 解法：去分母</h3>
+      <div class="card"><div class="card-title">例4（去分母判断）</div>
+        <div class="example"><div class="ex-body">把方程 $\dfrac{2x+1}{3}-\dfrac{5x+1}{4}=1$ 去分母，正确的是（　　）<br>A. $4(2x+1)-3(5x+1)=1$　B. $4(2x+1)-3(5x+1)=12$<br>C. $2(2x+1)-3(5x+1)=12$　D. $4(2x+1)-(5x+1)=12$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">B（各项乘 12，分子整体加括号）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变3（去分母判断）</div>
+        <div class="example"><div class="ex-body">解方程 $\dfrac{2x-1}{2}=\dfrac{1+x}{4}-1$ 时，去分母后得到的方程是（　　）<br>A. $2(2x-1)=1+x-1$　B. $2(2x-1)=1+x-4$　C. $4(2x-1)=1+x-4$　D. $2(2x-1)=(1+x)-1$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">B（各项乘 4：$2(2x-1)=1+x-4$，常数项 $-1$ 也要乘 4）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例5 / 变4（解方程）</div>
+        <div class="example"><div class="ex-body">解方程：<br>（1）$\dfrac{x+1}{2}-1=\dfrac{x}{4}$　（2）$\dfrac{x+2}{5}-\dfrac{x-1}{2}=1$　（3）$\dfrac{x}{4}-\dfrac{2x-1}{6}=1$</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）×4：$2(x+1)-4=x\Rightarrow x=2$　（2）×10：$2(x+2)-5(x-1)=10\Rightarrow x=-1$<br>（3）×12：$3x-2(2x-1)=12\Rightarrow x=-10$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q4">
+      <h3 class="sec-title">题目 · 含参方程</h3>
+      <div class="card"><div class="card-title">例1（命题判断）</div>
+        <div class="example"><div class="ex-body">$a$ 是有理数，判断下列命题：① 方程 $ax=0$ 的解是 $x=0$；② 方程 $ax=a$ 的解是 $x=1$；③ 方程 $ax=1$ 的解是 $x=\dfrac{1}{a}$。其中结论正确的个数是 ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">0 个（$a=0$ 时各命题均不成立，需分 $a=0$ 与 $a\neq0$ 讨论）</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（解的情况）</div>
+        <div class="example"><div class="ex-body">关于 $x$ 的方程 $mx+4=3x-n$，分别求 $m,n$ 为何值时方程有唯一解、无数多解、无解。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">整理得 $(m-3)x=-n-4$。<br>唯一解：$m\neq3$；无数解：$m=3$ 且 $n=-4$；无解：$m=3$ 且 $n\neq-4$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">关于 $x$ 的方程 $2a(x-1)=(5-a)x+3b$ 有无数多解，求 $a,b$ 的值。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">整理得 $(3a-5)x=3b+2a$；无数解须 $3a-5=0$ 且 $3b+2a=0\Rightarrow a=\dfrac{5}{3},\ b=-\dfrac{10}{9}$</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q5">
+      <h3 class="sec-title">题目 · 经济问题</h3>
+      <div class="card"><div class="card-title">例1（打折概念）</div>
+        <div class="example"><div class="ex-body">（1）原价 100 元打 8 折：____ 元；（2）原价 100 元提价 40%：____ 元；<br>（3）进价 100 元以 150 元卖出：利润 ____ 元、利润率 ____%；<br>（4）原价 $p$ 元打 8 折：____ 元；（5）原价 $p$ 元提价 40%：____ 元。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）80　（2）140　（3）50、50%　（4）$0.8p$　（5）$1.4p$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2</div>
+        <div class="example"><div class="ex-body">某商店将服装按成本价提高 40% 后标价，再以 8 折销售，仍获利 15 元，求每件成本。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设成本 $x$：$1.4x\times0.8=x+15\Rightarrow 1.12x=x+15\Rightarrow x=125$ 元</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3</div>
+        <div class="example"><div class="ex-body">书店一天卖两种书：甲种卖 1560 元，盈利 25%；乙种卖 1350 元，亏本 10%。这一天书店共盈利还是亏本多少元？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">甲成本 $\dfrac{1560}{1.25}=1248$，盈 312；乙成本 $\dfrac{1350}{0.9}=1500$，亏 150；共盈 $312-150=162$ 元</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">某商店同时售出两件衬衫，售价都是 60 元，一件赚 20%，一件赔 20%，此商店（　　）<br>A. 赚 5 元　B. 赔 5 元　C. 不赔不赚　D. 赚 10 元</div>
+        <details class="answer"><summary>答案</summary><div class="ans">B。进价分别为 $\dfrac{60}{1.2}=50$、$\dfrac{60}{0.8}=75$，总进价 125 元、总售价 120 元，赔 5 元</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2</div>
+        <div class="example"><div class="ex-body">夹克按成本价提高 50% 后标价，再按标价 8 折出售，每件卖 60 元，求每件成本。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$1.5x\times0.8=60\Rightarrow 1.2x=60\Rightarrow x=50$ 元</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q6">
+      <h3 class="sec-title">题目 · 调配与配套</h3>
+      <div class="card"><div class="card-title">例1（调配）</div>
+        <div class="example"><div class="ex-body">甲队 60 人、乙队 40 人，从甲队调多少人到乙队，两队人数就相等？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$60-x=40+x\Rightarrow x=10$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2</div>
+        <div class="example"><div class="ex-body">甲处 31 人、乙处 20 人，现调 18 人派往甲、乙两处，使甲处人数是乙处的 2 倍，应各派多少人？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设调甲 $x$ 人：$31+x=2(20+18-x)\Rightarrow 3x=45\Rightarrow x=15$，调甲 15 人、乙 3 人</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1（植树调配）</div>
+        <div class="example"><div class="ex-body">在甲处植树的有 23 人，在乙处植树的有 17 人，现调 20 人去支援，使在甲处植树的人数是乙处植树人数的 2 倍多 3 人，应调往甲、乙两处各多少人？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设调甲 $x$ 人：$23+x=2(17+20-x)+3\Rightarrow 3x=54\Rightarrow x=18$，调甲 18 人、乙 2 人</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3（配套）</div>
+        <div class="example"><div class="ex-body">1 名熟练工与 1 名新工每天共装 8 辆自行车；3 名熟练工与 5 名新工每天共装 28 辆。<br>（1）1 名新工每天装几辆？（2）商场每天售 20 辆，现有 2 名熟练工，至少还需招多少名新工？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设新工每天 $x$ 辆，熟练工 $8-x$：$3(8-x)+5x=28\Rightarrow x=2$，新工 2 辆、熟练工 6 辆。<br>（2）还需 $\dfrac{20-2\times6}{2}=4$ 名</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2</div>
+        <div class="example"><div class="ex-body">车间 28 人，每人每天生产螺栓 12 个或螺帽 18 个，1 个螺栓配 2 个螺帽成套，多少工人生产螺栓才能使螺栓螺帽刚好配套？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设 $x$ 人生产螺栓：$2\times12x=18(28-x)\Rightarrow 42x=504\Rightarrow x=12$，12 人生产螺栓、16 人生产螺帽</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q7">
+      <h3 class="sec-title">题目 · 行程与航行</h3>
+      <div class="card"><div class="card-title">例1（追及相遇）</div>
+        <div class="example"><div class="ex-body">甲、乙两站相距 300 千米，一列慢车从甲站开往乙站，每小时行 40 千米；一列快车从乙站开往甲站，每小时行 80 千米。已知慢车先行 1.5 小时，快车再开出，则快车开出多少小时后与慢车相遇？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设快车开出 $x$ 小时后相遇：$40(1.5+x)+80x=300\Rightarrow 60+120x=300\Rightarrow x=2$ 小时</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1（相遇 / 相距）</div>
+        <div class="example"><div class="ex-body">$A,B$ 两地相距 64 千米，甲从 $A$ 地出发每小时行 14 千米，乙从 $B$ 地出发每小时行 18 千米。<br>（1）若两人同时出发相向而行，需经过几小时两人相遇？<br>（2）若两人同时出发相向而行，需几小时两人相距 16 千米？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$(14+18)t=64\Rightarrow t=2$ 小时<br>（2）未相遇：$(14+18)t=64-16\Rightarrow t=1.5$；相遇后：$(14+18)t=64+16\Rightarrow t=2.5$ 小时</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（环形跑道）</div>
+        <div class="example"><div class="ex-body">环形跑道一圈长 400 米，乙每秒跑 6 米，甲每秒跑 8 米。<br>（1）若甲、乙在跑道上相距 8 米处同时反向出发，经过多少秒两人首次相遇？<br>（2）若甲在乙前面 8 米处同时同向出发，经过多少秒两人首次相遇？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）反向相向走 8 米相遇：$(8+6)t=8\Rightarrow t=\dfrac{4}{7}$ 秒<br>（2）甲追乙需多跑 $400-8=392$ 米：$(8-6)t=392\Rightarrow t=196$ 秒</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2（环形追及 / 多次相遇）</div>
+        <div class="example"><div class="ex-body">甲、乙沿 400 米环形跑道匀速跑步，甲的速度是乙的 1.5 倍，从同一起点朝同一方向同时出发，8 分钟后甲第一次追上乙。<br>（1）求甲、乙两人跑步的速度各是多少？<br>（2）若甲、乙从同一起点同时背向而行，经过多少时间两人恰好第五次相遇？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）设乙速 $v$ m/s：$(1.5v-v)\times480=400\Rightarrow v=\dfrac{5}{6}$ m/s，甲速 $\dfrac{5}{4}$ m/s<br>（2）第五次相遇共走 $5\times400=2000$ 米：$(v+1.5v)t=2000\Rightarrow t=480$ 秒 $=8$ 分钟</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例3（航行）</div>
+        <div class="example"><div class="ex-body">轮船在两码头间航行，顺水需 8 小时、逆水需 12 小时，静水速 20 km/h，求水流速度和两码头距离。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设水速 $x$：$8(20+x)=12(20-x)\Rightarrow 20x=80\Rightarrow x=4$；距离 $=8\times24=192$ km</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变3</div>
+        <div class="example"><div class="ex-body">在风速 24 km/h 条件下，飞机顺风从 $A$ 到 $B$ 用 2.8 小时，逆风返回用 3 小时。求无风时航速及两机场航程。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设无风航速 $x$：$2.8(x+24)=3(x-24)\Rightarrow 0.2x=139.2\Rightarrow x=696$；航程 $=3\times672=2016$ km</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">补充（相遇追及）</div>
+        <div class="example"><div class="ex-body">甲、乙从相距 60 km 的两地同时相向而行，甲速 4 km/h、乙速 6 km/h，几小时后相遇？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$(4+6)t=60\Rightarrow t=6$ 小时</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q8">
+      <h3 class="sec-title">题目 · 计费与方案</h3>
+      <div class="card"><div class="card-title">例1（阶梯水费）</div>
+        <div class="example"><div class="ex-body">每户每月用水不超过 15 m³ 按 1.6 元/m³，超过部分按 2.4 元/m³。小明家六月份交水费 33.6 元，实际用水（　　）<br>A. 21　B. 20　C. 19　D. 18 m³</div>
+        <details class="answer"><summary>答案</summary><div class="ans">C。$15\times1.6=24$，超部分 $\dfrac{33.6-24}{2.4}=4$，共 $15+4=19$ m³</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（打折销售方案）</div>
+        <div class="example"><div class="ex-body">商场用 2000 元购进 10 件毛衣，标价 400 元/件。一次买 1 件打 8 折；一次买 2 件或以上打 6 折。售完后获利 44%。<br>（1）"一次买 1 件"的方式售出几件？（2）小颖买 3 件有哪几种购买方案？哪种最省？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）设"一件"售出 $x$ 件：$400\times0.8x+400\times0.6(10-x)=2000\times1.44\Rightarrow x=6$<br>（2）一次买 3 件：$400\times0.6\times3=720$ 元最省；分 3 次各买 1 件 $=960$ 元</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1（出租车）</div>
+        <div class="example"><div class="ex-body">起步价 7 元（3 km 内），超过 3 km 每增加 1 km 多收 2.4 元（不足 1 km 按 1 km 计）。某人付 19 元，路程 $x$ 的最大值是多少？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$7+2.4(x-3)=19\Rightarrow x=8$ km</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变2（双 11 促销）</div>
+        <div class="example"><div class="ex-body">规则：购物不超过 100 元不优惠；超过 100 不足 500 全部打 9 折；超过 500 的，500 元部分打 9 折、超过部分打 8 折。<br>（1）小丽第 1 次购标价 200 元的商品，实际付款多少元？<br>（2）第 2 次实际付款 490 元，原价多少？节约多少？<br>（3）两次合为一次购买是否更省？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$200\times0.9=180$ 元<br>（2）设原价 $y$：$500\times0.9+0.8(y-500)=490\Rightarrow y=550$，节约 60 元<br>（3）两次合计标价 750、实付 670；合并：$500\times0.9+0.8\times250=650\lt 670$，更省</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q9">
+      <h3 class="sec-title">题目 · 数字与日历</h3>
+      <div class="card"><div class="card-title">例1（数字）</div>
+        <div class="example"><div class="ex-body">一个两位数，十位数字是个位数字的 2 倍，把两个数字对调，所得新数比原数小 27，求这个两位数。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设个位 $x$、十位 $2x$：原数 $21x$，对调 $12x$；$21x-12x=27\Rightarrow x=3$，原数 $63$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">变1</div>
+        <div class="example"><div class="ex-body">小明把一个题目的答案十位与个位写颠倒，结果比正确答案大 36，且正确答案个位数字是十位数字的 2 倍。求正确答案。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设十位 $x$、个位 $2x$：正确答案 $12x$，写反 $21x$；$21x-12x=36\Rightarrow x=4$，正确答案 $48$</div></details></div>
+      </div>
+      <div class="card"><div class="card-title">例2（日历）</div>
+        <div class="example"><div class="ex-body">日历中框出一个 $2\times2$ 的 4 个日期（横行差 1、竖列差 7）。<br>（1）若框出的 4 个数和为 76，求这 4 天；<br>（2）框出的 4 个数和可能是 26 吗？为什么？</div>
+        <details class="answer"><summary>答案</summary><div class="ans">设左上角为 $x$：$x+(x+1)+(x+7)+(x+8)=4x+16$。<br>（1）$4x+16=76\Rightarrow x=15$，即 15、16、22、23<br>（2）$4x+16=26\Rightarrow x=2.5$ 不是整数，不可能</div></details></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

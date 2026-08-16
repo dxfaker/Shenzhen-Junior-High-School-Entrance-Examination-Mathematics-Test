@@ -1,0 +1,226 @@
+/* ============ 七年级数学教学站 · 极简笔记风 ============ */
+:root {
+  --text: #1a1a1a;
+  --muted: #666;
+  --faint: #999;
+  --line: #ddd;
+  --link: #0969da;
+  --bg: #ffffff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.8;
+  font-size: 16px;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+
+/* 顶部温馨提示 */
+.site-notice {
+  max-width: 760px;
+  margin: 0 auto 28px;
+  padding: 10px 16px;
+  font-size: 13.5px;
+  color: #6b6b6b;
+  background: #f7f7f7;
+  border-radius: 8px;
+  line-height: 1.7;
+}
+.layout .content .site-notice { margin-left: 0; margin-right: 0; max-width: none; }
+
+/* ---------- 首页 ---------- */
+.home-wrap { max-width: 780px; margin: 0 auto; padding: 56px 24px 100px; }
+.site-title { font-size: 30px; font-weight: 700; margin: 0 0 6px; letter-spacing: .5px; }
+.site-sub { color: var(--muted); font-size: 15px; margin: 0 0 44px; }
+.book-block { margin-bottom: 44px; }
+.book-block h2 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.book-desc { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+.chap-list { list-style: none; margin: 0; padding: 0; }
+.chap-list li {
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.chap-list li:last-child { border-bottom: none; }
+.chap-list li .chap-name { font-size: 15px; }
+.chap-list li .chap-date { color: var(--faint); font-size: 13px; white-space: nowrap; }
+.tag-new { color: var(--link); font-size: 12px; margin-left: 10px; }
+.tag-plan { color: var(--faint); font-size: 13px; }
+
+/* ---------- 内容页：左侧目录 + 正文 ---------- */
+.layout { display: flex; align-items: flex-start; }
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  border-right: 1px solid var(--line);
+  padding: 32px 18px 40px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.sidebar .sb-title { font-weight: 700; font-size: 15px; color: var(--text); margin-bottom: 2px; }
+.sidebar .sb-sub { font-size: 12px; color: var(--faint); margin-bottom: 22px; }
+.sidebar .sb-group { margin-bottom: 18px; }
+.sidebar .sb-group > .sb-group-title {
+  font-size: 12px;
+  color: var(--faint);
+  letter-spacing: .5px;
+  margin: 0 0 6px;
+}
+.sidebar a.sb-item { display: block; padding: 4px 6px; color: var(--muted); border-radius: 4px; }
+.sidebar a.sb-item:hover { color: var(--text); background: #f2f2f2; text-decoration: none; }
+.sidebar a.sb-item.active { color: var(--text); font-weight: 600; }
+
+.content { flex: 1; max-width: 760px; margin: 0 auto; padding: 44px 44px 120px; min-width: 0; }
+.crumb { color: var(--faint); font-size: 13px; margin-bottom: 24px; }
+.crumb a { color: var(--faint); }
+.crumb a:hover { color: var(--link); }
+.chapter-title { font-size: 28px; font-weight: 700; margin: 0 0 8px; letter-spacing: .5px; }
+.chapter-intro { color: var(--muted); margin: 0 0 40px; font-size: 15px; }
+
+/* ---------- 小节 ---------- */
+section.block { margin-bottom: 56px; }
+section.block > h3.sec-title {
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* 知识块：无框无底色，纯文字 */
+.card { margin-bottom: 20px; }
+.card .card-title {
+  font-weight: 700;
+  margin: 0 0 8px;
+  font-size: 16.5px;
+}
+.card ul { margin: 0; padding-left: 26px; }
+.card li { margin-bottom: 6px; }
+.card p { margin: 0 0 8px; }
+
+/* 知识聚焦表格 */
+table.kf { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 14.5px; }
+table.kf th, table.kf td { border: 1px solid #d0d0d0; padding: 7px 10px; text-align: center; }
+table.kf th { background: #f5f5f5; font-weight: 600; }
+table.kf td { background: #fff; }
+
+/* 教材原图 */
+.kf-img-wrap { margin: 12px 0; }
+.kf-img-wrap img.kf-img {
+  max-width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  display: block;
+  margin: 0 auto;
+}
+.kf-cap { font-size: 12.5px; color: var(--faint); margin-top: 6px; text-align: center; }
+
+/* 例题 */
+.example { margin-bottom: 18px; }
+.example .ex-head { font-weight: 700; margin-bottom: 4px; }
+.example .ex-body { margin: 0 0 4px; }
+details.answer { margin-top: 4px; }
+details.answer summary {
+  cursor: pointer;
+  color: var(--link);
+  font-size: 14px;
+  display: inline-block;
+}
+details.answer summary:hover { text-decoration: underline; }
+details.answer .ans {
+  margin-top: 8px;
+  padding: 10px 14px;
+  background: #f7f7f7;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* 公式块 */
+.eq-block { text-align: center; margin: 14px 0; overflow-x: auto; }
+code { background: #f4f4f4; padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+
+/* 题型列表 */
+.topic-list { list-style: none; padding: 0; margin: 0; }
+.topic-list li { padding: 7px 0 7px 22px; position: relative; font-size: 15.5px; }
+.topic-list li::before { content: "•"; position: absolute; left: 4px; color: var(--muted); }
+
+/* 数学史彩蛋 */
+.math-story { font-size: 14px; color: var(--muted); margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); }
+
+/* ---------- 站内搜索 ---------- */
+.search-wrap { max-width: 780px; margin: 0 auto; padding: 40px 24px 100px; }
+.search-head { margin-bottom: 24px; }
+.search-back { color: var(--muted); font-size: 14px; display: block; margin-bottom: 16px; }
+.search-back:hover { color: var(--text); }
+.search-input {
+  width: 100%; max-width: 620px; box-sizing: border-box;
+  display: block; margin: 0 auto;
+  padding: 13px 18px; font-size: 16px;
+  border: 1px solid #ccc; border-radius: 10px;
+  outline: none;
+  text-align: center;
+}
+.search-input:focus { border-color: #999; box-shadow: 0 0 0 2px rgba(0,0,0,.07); }
+.search-results { margin-top: 8px; }
+.search-count { color: var(--muted); font-size: 14px; margin: 12px 0 18px; }
+.search-hint { color: var(--faint); font-size: 15px; margin-top: 32px; text-align: center; }
+.search-item {
+  padding: 16px 4px; border-bottom: 1px solid var(--line);
+}
+.search-item-title { font-size: 17px; font-weight: 600; color: var(--text); }
+.search-item-title:hover { color: #555; }
+.search-snippet { color: var(--muted); font-size: 14px; line-height: 1.7; margin: 6px 0 6px; }
+.search-snippet mark { background: #fff3b0; padding: 0 2px; border-radius: 2px; color: inherit; }
+.search-go { font-size: 13px; color: #666; }
+
+/* 侧栏/首页搜索框 */
+.sb-search { margin: 0 0 16px; }
+.sb-search input {
+  width: 100%; box-sizing: border-box;
+  padding: 7px 11px; font-size: 13px;
+  border: 1px solid #ddd; border-radius: 7px; outline: none;
+}
+.home-search { max-width: 600px; margin: 0 auto 36px; display: flex; gap: 10px; }
+.home-search input {
+  flex: 1; padding: 10px 16px; font-size: 15px; text-align: center;
+  border: 1px solid #ccc; border-radius: 9px; outline: none;
+}
+.home-search button {
+  padding: 0 22px; border: none; border-radius: 9px;
+  background: #7a7a7a; color: #fff; font-size: 15px; cursor: pointer;
+}
+.home-search button:hover { background: #5f5f5f; }
+
+/* 打印 / 移动端 */
+@media print { .sidebar { display: none; } .content { max-width: none; padding: 0; } }
+@media (max-width: 760px) {
+  .layout { display: block; }
+  .sidebar { position: static; width: auto; height: auto; border-right: none; border-bottom: 1px solid var(--line); }
+  .content { padding: 24px 20px 80px; }
+}
+
+/* 正方体 11 种展开图 */
+.net-wrap { margin: 12px 0 4px; }
+.net-type { font-weight: 700; margin: 12px 0 6px; font-size: 14.5px; }
+.net-grid { display: flex; flex-wrap: wrap; gap: 14px 14px; align-items: flex-start; }
+.net-fig { margin: 0; text-align: center; }
+.net-fig svg { display: block; margin: 0 auto; background: #fff; }
+.net-cap { font-size: 12.5px; color: var(--faint); margin-top: 4px; }
+
+/* 统计图 */
+.stat-fig { margin: 10px 0 4px; text-align: center; overflow-x: auto; }
+.stat-fig svg { max-width: 100%; height: auto; }
+.stat-cap { font-size: 12.5px; color: var(--faint); margin-top: 4px; }

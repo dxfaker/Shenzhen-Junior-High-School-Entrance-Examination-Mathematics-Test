@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一章 有理数 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+</head>
+<body>
+<div class="layout">
+
+  <!-- ============ 左侧目录 ============ -->
+  <nav class="sidebar">
+    <div class="sb-title">第一章 有理数</div>
+    <div class="sb-sub">初一秋季 · 人教 + 培优拓展</div>
+    <form class="sb-search" action="search.html" method="get">
+      <input type="text" name="q" placeholder="搜索知识点">
+    </form>
+    <div class="sb-group">
+      <div class="sb-group-title">知识点</div>
+      <a class="sb-item" href="#kp11">1.1 正数和负数</a>
+      <a class="sb-item" href="#kp12">1.2 有理数及大小比较</a>
+      <a class="sb-item" href="#kp13">拓展：数轴中点与动点</a>
+      <a class="sb-item" href="#kp14">拓展：绝对值进阶</a>
+    </div>
+    <div class="sb-group">
+      <div class="sb-group-title">题目</div>
+      <a class="sb-item" href="#q1">有理数分类</a>
+      <a class="sb-item" href="#q2">数轴与比较</a>
+      <a class="sb-item" href="#q3">中点与折叠</a>
+      <a class="sb-item" href="#q4">数轴动点</a>
+      <a class="sb-item" href="#q5">绝对值基本运算</a>
+      <a class="sb-item" href="#q6">绝对值非负性</a>
+      <a class="sb-item" href="#q7">绝对值化简</a>
+      <a class="sb-item" href="#q8">绝对值分类讨论</a>
+      <a class="sb-item" href="#q9">绝对值几何意义</a>
+    </div>
+    <div class="sb-group">
+      <a class="sb-item" href="index.html">← 返回目录</a>
+    </div>
+  </nav>
+
+  <!-- ============ 正文 ============ -->
+  <main class="content">
+    <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+    <div class="crumb"><a href="index.html">初中数学</a> / 初一秋季 / 第一章 有理数</div>
+    <h1 class="chapter-title">第一章　有理数</h1>
+    <p class="chapter-intro">把数的范围从非负有理数扩充到有理数：认识负数、用数轴表示数、理解相反数与绝对值、会比较大小。知识点部分参考人教版教材，题目部分收录培优讲义第2、3讲全部例题与变式。</p>
+
+    <!-- ==================== 知识点区 ==================== -->
+
+    <section class="block" id="kp11">
+      <h3 class="sec-title">1.1　正数和负数</h3>
+      <div class="card">
+        <div class="card-title">定义</div>
+        <p>像 $3,\ 50,\ 7.8\%$ 这样<b>大于 0</b> 的数叫作<b>正数</b>；像 $-3,\ -10,\ -0.7\%$ 这样在正数前加上符号"－"（负号）的数叫作<b>负数</b>。<br>
+        <b>0 既不是正数，也不是负数</b>，它是正数与负数的分界。</p>
+      </div>
+      <div class="card">
+        <div class="card-title">0 的意义（不只是一无所有）</div>
+        <ul>
+          <li>0 是正数与负数的<b>分界点</b></li>
+          <li>0 是确定的量：$0^\circ$C 是确定的温度、海拔 0m 是确定的高度（基准）</li>
+          <li>0 可表示"没有"，也可表示"水位不变""体重无变化"等基准状态</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">用正负数表示相反意义的量</div>
+        <ul>
+          <li>温度：零上 $3^\circ$C 记 $+3^\circ$C，零下 $3^\circ$C 记 $-3^\circ$C</li>
+          <li>盈亏：盈利 50 万记 $+50$，亏损 10 万记 $-10$</li>
+          <li>增长率：增长 $7.8\%$ 记 $+7.8\%$，减少 $0.7\%$ 记 $-0.7\%$</li>
+          <li>海拔：海平面为 0，高于记正、低于记负（珠峰 $8848.86$m，艾丁湖 $-154.31$m）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp12">
+      <h3 class="sec-title">1.2　有理数及其大小比较</h3>
+      <div class="card">
+        <div class="card-title">有理数分类</div>
+        <p><b>整数和分数统称为有理数</b>。</p>
+        <div class="eq-block">$$
+        \text{有理数} = \begin{cases}
+          整数：\begin{cases}正整数\\ 0\\ 负整数\end{cases}\\
+          分数：\begin{cases}正分数\\ 负分数\end{cases}
+        \end{cases}
+        $$</div>
+        <p>也可按符号分：正有理数 / 0 / 负有理数。任何有理数都可写成 $\dfrac{p}{q}$（$p,q$ 为整数，$q\neq0$）。</p>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">数轴示意图</div>
+        <p>规定了<b>原点、正方向和单位长度</b>的直线叫作<b>数轴</b>。</p>
+        <div class="eq-block">
+        <svg width="460" height="60" viewBox="0 0 460 60" xmlns="http://www.w3.org/2000/svg">
+          <line x1="20" y1="30" x2="440" y2="30" stroke="#333" stroke-width="1.5"/>
+          <polygon points="440,25 452,30 440,35" fill="#333"/>
+          <line x1="230" y1="24" x2="230" y2="36" stroke="#333" stroke-width="1.5"/>
+          <circle cx="230" cy="30" r="2.5" fill="#333"/>
+          <text x="222" y="18" font-size="13" fill="#333">O</text>
+          <g fill="#333">
+            <line x1="70" y1="27" x2="70" y2="33" stroke="#333"/>
+            <line x1="150" y1="27" x2="150" y2="33" stroke="#333"/>
+            <line x1="310" y1="27" x2="310" y2="33" stroke="#333"/>
+            <line x1="390" y1="27" x2="390" y2="33" stroke="#333"/>
+          </g>
+          <text x="60" y="50" font-size="13" fill="#333">-2</text>
+          <text x="143" y="50" font-size="13" fill="#333">-1</text>
+          <text x="306" y="50" font-size="13" fill="#333">1</text>
+          <text x="384" y="50" font-size="13" fill="#333">2</text>
+          <text x="205" y="50" font-size="13" fill="#333">0</text>
+          <text x="200" y="14" font-size="12" fill="#666">原点 0，向右为正方向</text>
+        </svg>
+        </div>
+        <p>三要素：<b>原点、正方向、单位长度</b>；数轴上右边的数总比左边的大。</p>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">"四非"（培优）</div>
+        <ul>
+          <li>非负数 = 0 和正数；非正数 = 0 和负数</li>
+          <li>非负整数 = 0 和正整数；非正整数 = 0 和负整数</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">数轴上的点</div>
+        <ul>
+          <li>有理数都可以用数轴上的点表示（数形结合的工具）</li>
+          <li>正数总大于零，负数总小于零，正数大于负数</li>
+          <li>两点距离 = 右边点表示的数 $-$ 左边点表示的数</li>
+          <li>到原点距离相等的点对应两个互为相反数</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">注意</div>
+        <ul>
+          <li>没有最大或最小的正数，也没有最大或最小的负数</li>
+          <li>没有最大的有理数，也没有最小的有理数</li>
+          <li>但有最大的负整数 $-1$，最小的正整数 $1$</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">相反数与倒数</div>
+        <ul>
+          <li><b>相反数</b>：只有符号不同的两个数叫作互为相反数（$a$ 与 $-a$）；0 的相反数是 0</li>
+          <li>相反数性质：若 $a+b=0$，则 $a$ 与 $b$ 互为相反数；若 $a$ 与 $b$ 互为相反数，则 $a+b=0$（两句话互相等价）</li>
+          <li>相反数求法：具体数变符号；在代数式前添负号（$a$ 的相反数是 $-a$）</li>
+          <li><b>倒数</b>：乘积为 1 的两个数互为倒数，$a\ (a\neq0)$ 的倒数是 $\dfrac{1}{a}$</li>
+          <li><b>负倒数</b>：乘积为 $-1$ 的两个数；正数倒数为正、负数倒数为负</li>
+          <li><b>0 没有倒数，也没有负倒数</b></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">绝对值</div>
+        <ul>
+          <li><b>数轴上表示数 $a$ 的点与原点的距离，叫作数 $a$ 的绝对值</b>，记作 $|a|$</li>
+          <li>绝对值具有非负性：对任意有理数 $a$，恒有 $|a|\ge0$</li>
+          <li>$|a|=\begin{cases}a,& a\gt 0\\ 0,& a=0\\ -a,& a\lt 0\end{cases}$</li>
+          <li>互为相反数的两个数绝对值相等：$|a|=|-a|$</li>
+          <li><b>非负性</b>：$|a|\ge0$，且 $|a|+b^2=0\Rightarrow a=0,\ b=0$（绝对值与偶次幂都非负）</li>
+        </ul>
+        
+      </div>
+      <div class="card">
+        <div class="card-title">绝对值的化简</div>
+        <ul>
+          <li><b>去绝对值符号时，应将绝对值符号内的数（或式子）看做一个整体</b>，并注意去掉绝对值后的去括号、符号变化</li>
+          <li>依据：$|a|=\begin{cases}a,& a\gt 0\\ 0,& a=0\\ -a,& a\lt 0\end{cases}$——先判断"绝对值内"整体的正负，再去掉绝对值符号</li>
+          <li>常见：$|a-b|$ 中若 $a\lt b$，则 $|a-b|=b-a$；$|a-b|+|b-c|$ 需先由数轴判断各式的正负再化简</li>
+          <li>若式中有多个绝对值，可<b>逐个分析、分段讨论</b>（零点分段法），把绝对值化为普通式子</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">大小比较</div>
+        <ul>
+          <li>正数大于 0，0 大于负数，正数大于负数</li>
+          <li><b>两个负数，绝对值大的反而小</b>（如 $-5\lt -3$，因为 $|-5|\gt |-3|$）</li>
+          <li>先<b>化简符号</b>再比较：如 $-\left(-1\right)=1$，$-\left|{-2}\right|=-2$，再比较大小</li>
+          <li>利用数轴：数轴上右边的点对应的数总比左边的大</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp13">
+      <h3 class="sec-title">培优拓展 · 数轴上的中点与动点</h3>
+      <div class="card">
+        <div class="card-title">中点公式</div>
+        <div class="eq-block">$$点A(a) 与 点B(b) 的中点 = \frac{a+b}{2}$$</div>
+        <p>例：$-3$ 与 $5$ 的中点是 $\dfrac{-3+5}{2}=1$。</p>
+      </div>
+      <div class="card">
+        <div class="card-title">动点问题基本模型</div>
+        <ul>
+          <li>点从 $x_0$ 出发以速度 $v$ 运动 $t$ 秒：向右到 $x_0+vt$，向左到 $x_0-vt$</li>
+          <li><b>相遇</b>：两点位置相等，列 $x_1=x_2$</li>
+          <li><b>相距 $d$</b>：$|x_1-x_2|=d$（注意一般有两解）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="kp14">
+      <h3 class="sec-title">培优拓展 · 绝对值进阶</h3>
+      <div class="card">
+        <div class="card-title">分类讨论（$\dfrac{|a|}{a}$ 型）</div>
+        <ul>
+          <li>若 $a\gt 0$，$\dfrac{|a|}{a}=1$；若 $a\lt 0$，$\dfrac{|a|}{a}=-1$</li>
+          <li>$a,b$ 均不为 0：$\dfrac{|a|}{a}+\dfrac{|b|}{b}$ 的值为 $2,\ 0,\ -2$（按正负个数讨论）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">非负性</div>
+        <div class="eq-block">$$|a|+|b|+|c|=0 \;\Rightarrow\; a=b=c=0$$</div>
+      </div>
+      <div class="card">
+        <div class="card-title">绝对值的几何意义</div>
+        <ul>
+          <li><b>$|x-a|$ 表示数轴上点 $x$ 与点 $a$ 之间的距离</b>；$|x|=|x-0|$ 表示点 $x$ 到原点的距离</li>
+          <li>$|a-b|=|b-a|$（距离不分方向）；两点间距离 = 右边的数 − 左边的数，或加绝对值</li>
+          <li>注意变形：$|x+a|=|x-(-a)|$（绝对值内是"减"才表示距离，见到"加"先改成减号形式）</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">两个绝对值之和的最小值</div>
+        <ul>
+          <li>设 $a&lt;b$，则 $|x-a|+|x-b|$：当 <b>$a\le x\le b$</b>（$x$ 在两点之间，含端点）时取最小值 $b-a$</li>
+          <li>几何解释：$x$ 在 $a$、$b$ 之间时，到两点的距离之和恰等于 $a$、$b$ 间的距离（<b>定值</b>）；$x$ 在区间外时，有一段距离被"拉长"，和更大</li>
+          <li>例：$|x-1|+|x+1|$，当 $-1\le x\le1$ 时取最小值 $2$</li>
+        </ul>
+        <div class="stat-fig">
+<svg width="440" height="150" viewBox="0 0 440 150" xmlns="http://www.w3.org/2000/svg">
+<line x1="40" y1="80" x2="390" y2="80" stroke="#333" stroke-width="1.3"/>
+<polygon points="390,76 402,80 390,84" fill="#333"/>
+<line x1="120" y1="80" x2="220" y2="80" stroke="#c0392b" stroke-width="4" opacity="0.55"/>
+<line x1="220" y1="80" x2="320" y2="80" stroke="#2980b9" stroke-width="4" opacity="0.55"/>
+<line x1="120" y1="74" x2="120" y2="86" stroke="#333" stroke-width="1.2"/>
+<circle cx="120" cy="80" r="3.5" fill="#222"/>
+<text x="120" y="100" font-size="13" text-anchor="middle" fill="#333">a</text>
+<line x1="220" y1="74" x2="220" y2="86" stroke="#333" stroke-width="1.2"/>
+<circle cx="220" cy="80" r="3.5" fill="#222"/>
+<text x="220" y="100" font-size="13" text-anchor="middle" fill="#333">x</text>
+<line x1="320" y1="74" x2="320" y2="86" stroke="#333" stroke-width="1.2"/>
+<circle cx="320" cy="80" r="3.5" fill="#222"/>
+<text x="320" y="100" font-size="13" text-anchor="middle" fill="#333">b</text>
+<text x="170" y="68" font-size="12.5" text-anchor="middle" fill="#c0392b">|x−a|</text>
+<text x="270" y="68" font-size="12.5" text-anchor="middle" fill="#2980b9">|x−b|</text>
+<line x1="120" y1="116" x2="320" y2="116" stroke="#888" stroke-width="1"/>
+<line x1="120" y1="112" x2="120" y2="120" stroke="#888" stroke-width="1"/>
+<line x1="320" y1="112" x2="320" y2="120" stroke="#888" stroke-width="1"/>
+<text x="220" y="134" font-size="12.5" text-anchor="middle" fill="#333">x 在 [a, b] 之间时，两段距离和恒为 b−a（最小）</text>
+</svg>
+          <div class="stat-cap">x 在 [a,b] 内任一点，两段距离之和恒等于 b−a</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">多个绝对值之和的最小值（奇中偶间）</div>
+        <ul>
+          <li>设零点按从小到大排列为 $a_1&lt;a_2&lt;\cdots&lt;a_n$：</li>
+          <li><b>奇数个零点</b>：$x$ 取<b>正中间的那个零点</b> $a_{\frac{n+1}{2}}$ 时，和最小</li>
+          <li><b>偶数个零点</b>：$x$ 取<b>中间区间</b> $[a_{\frac n2},\ a_{\frac n2+1}]$ 上任意一点时，和最小</li>
+          <li><b>最小值算法</b>：从两端往中间配对，最小值 $=(a_n-a_1)+(a_{n-1}-a_2)+\cdots$（每对绝对值的最小距离之和）</li>
+          <li>例：$|x+2|+|x-1|+|x-3|$，零点 $-2,1,3$（奇数个）→ $x=1$ 时最小，最小值 $(3-(-2))+0=5$</li>
+          <li>例：$|x-1|+|x-2|+\cdots+|x-100|$（100 个，偶数个）→ $x\in[50,51]$ 时最小</li>
+        </ul>
+        <div class="stat-fig">
+<svg width="440" height="205" viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg">
+<line x1="60" y1="55" x2="380" y2="55" stroke="#333" stroke-width="1.3"/>
+<polygon points="380,51 390,55 380,59" fill="#333"/>
+<line x1="130" y1="50" x2="130" y2="60" stroke="#333" stroke-width="1.1"/>
+<text x="130" y="73" font-size="11" text-anchor="middle" fill="#333">-2</text>
+<line x1="235" y1="50" x2="235" y2="60" stroke="#333" stroke-width="1.1"/>
+<text x="235" y="73" font-size="11" text-anchor="middle" fill="#333">1</text>
+<line x1="305" y1="50" x2="305" y2="60" stroke="#333" stroke-width="1.1"/>
+<text x="305" y="73" font-size="11" text-anchor="middle" fill="#333">3</text>
+<circle cx="130" cy="55" r="3.5" fill="#222"/>
+<circle cx="235" cy="55" r="3.5" fill="#222"/>
+<circle cx="305" cy="55" r="3.5" fill="#222"/>
+<circle cx="235" cy="55" r="6" fill="#c0392b" opacity="0.7"/>
+<text x="200" y="45" font-size="13" fill="#333">奇数个零点：x 取正中间的点（如 x=1）</text>
+<line x1="60" y1="150" x2="380" y2="150" stroke="#333" stroke-width="1.3"/>
+<polygon points="380,146 390,150 380,154" fill="#333"/>
+<line x1="98" y1="145" x2="98" y2="155" stroke="#333" stroke-width="1.1"/>
+<text x="98" y="168" font-size="11" text-anchor="middle" fill="#333">-3</text>
+<line x1="166" y1="145" x2="166" y2="155" stroke="#333" stroke-width="1.1"/>
+<text x="166" y="168" font-size="11" text-anchor="middle" fill="#333">-1</text>
+<line x1="268" y1="145" x2="268" y2="155" stroke="#333" stroke-width="1.1"/>
+<text x="268" y="168" font-size="11" text-anchor="middle" fill="#333">2</text>
+<line x1="370" y1="145" x2="370" y2="155" stroke="#333" stroke-width="1.1"/>
+<text x="370" y="168" font-size="11" text-anchor="middle" fill="#333">5</text>
+<circle cx="98" cy="150" r="3.5" fill="#222"/>
+<circle cx="166" cy="150" r="3.5" fill="#222"/>
+<circle cx="268" cy="150" r="3.5" fill="#222"/>
+<circle cx="370" cy="150" r="3.5" fill="#222"/>
+<line x1="166" y1="150" x2="268" y2="150" stroke="#c0392b" stroke-width="5" opacity="0.6"/>
+<text x="200" y="140" font-size="13" fill="#333">偶数个零点：x 取中间区间（如 [−1, 2]）</text>
+</svg>
+          <div class="stat-cap">奇数个取正中间的点、偶数个取正中间区间（口诀：奇中偶间）</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">绝对值之差的最值（培优）</div>
+        <ul>
+          <li>设 $a&lt;b$，则 $|x-a|-|x-b|$：当 $x\le a$ 时取最小值 $-(b-a)$；当 $x\ge b$ 时取最大值 $b-a$</li>
+          <li>即 <b>$-|a-b|\le |x-a|-|x-b|\le |a-b|$</b>（两段距离之差的最值，在 $x$ 位于端点外侧时取得）</li>
+          <li>例：$|x-1|-|x-3|$ 的最大值是 $2$（当 $x\ge3$），最小值是 $-2$（当 $x\le1$）</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 题目区（第2、3讲） ==================== -->
+    <div class="crumb" style="margin-top:64px">—— 以下为题目，按知识点分组 ——</div>
+
+    <section class="block" id="q1">
+      <h3 class="sec-title">题目 · 有理数分类</h3>
+
+      <div class="card"><div class="card-title">例1把下列各数填入相应的横线上</div>
+        <p>① $-23$　② $0.5$　③ $-28.2$　④ $-0.14$　⑤ $\dfrac{2}{7}$　⑥ $3.010010001\cdots$　⑦ $-6.535535553\cdots$　⑧ $0.123456789\cdots$</p>
+        <p>整数有（填序号）：____　正数有（填序号）：____　负分数有（填序号）：____　非负数有（填序号）：____　非负整数有（填序号）：____</p>
+        <details class="answer"><summary>答案</summary><div class="ans">整数：①；正数：②⑤⑥⑧；负分数：③④；非负数：②⑤⑥⑧；非负整数：无（没有 0 和正整数）</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变1</div>
+        <p>将下列各数填入相应的集合：<br>
+        正数集合：____　非正数集合：____　整数集合：____　负分数集合：____</p>
+        <details class="answer"><summary>答案</summary><div class="ans">方法同例 1：先按"整数 / 分数"和"符号"两条线逐个归类；注意 0 归入非正数（非负整数）但不归入正数</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">例2下列说法正确的是（　　）</div>
+        <p>A. 一个数前面加上"－"号，这个数就是负数<br>
+        B. 有理数是指整数、分数、零、正有理数、负有理数这五类<br>
+        C. 非负数包括零和整数<br>
+        D. 零既不是正数也不是负数</p>
+        <details class="answer"><summary>答案</summary><div class="ans">D。A 错：$-(-3)=3$ 是正数；B 错：分类标准混乱；C 错：非负数=0 和正数（不是整数）</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变2下列说法正确的是（　　）</div>
+        <p>A. $-a$ 一定是负数<br>
+        B. 一个数不是正数就是负数<br>
+        C. 整数分为正整数和负整数<br>
+        D. 在正数前面加"－"号，就成了负数</p>
+        <details class="answer"><summary>答案</summary><div class="ans">D。A 错：$a$ 可能为负；B 错：还有 0；C 错：漏了 0</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">基础巩固</div>
+        <div class="example"><div class="ex-body">1. 最大的负整数是 ____，最小的正整数是 ____，绝对值最小的有理数是 ____。</div>
+        <details class="answer"><summary>答案</summary><div class="ans">$-1$；$1$；$0$</div></details></div>
+        <div class="example"><div class="ex-body">2. 没有最大的正数，也没有最小的负数；没有最大的有理数，也没有最小的有理数。（判断对错）</div>
+        <details class="answer"><summary>答案</summary><div class="ans">对</div></details></div>
+      </div>
+    </section>
+
+    <section class="block" id="q2">
+      <h3 class="sec-title">题目 · 数轴与比较</h3>
+
+      <div class="card"><div class="card-title">例1</div>
+        <p>在数轴上把下列各数表示出来，并用"&lt;"把它们连接起来：$-5,\ -4,\ -2,\ 0,\ 3$。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">先画数轴标点，再从左到右连接：$-5\lt -4\lt -2\lt 0\lt 3$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变1</div>
+        <p>画出数轴，并在数轴上画出表示下列各数的点：$-4,\ 3.5,\ -\dfrac{1}{2},\ 0,\ 2.5$，再按从左到右的顺序排成一行。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">$-4\lt -\dfrac{1}{2}\lt 0\lt 2.5\lt 3.5$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">例2</div>
+        <p>（1）数轴上表示 $-2$ 和 $3$ 的两点分别是点 $A$ 和点 $B$，则 $A$、$B$ 两点间的距离为 ____。<br>
+        （2）数轴上的点 $A$ 到原点的距离是 4，则点 $A$ 表示的数为（　　）　A. 4　B. $-4$　C. $4$ 或 $-4$　D. 2 或 $-2$<br>
+        （3）一个点从数轴上的原点开始，先向右移动 3 个单位长度，再向左移动 5 个单位长度，终点表示的数是 ____。<br>
+        （4）小明写作业时不慎将两滴墨水滴在数轴上，根据图中数值，你能确定墨迹盖住的整数是哪些吗？</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$3-(-2)=5$；（2）C；（3）$0+3-5=-2$；（4）看图找介于两可见刻度之间的所有整数</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变2</div>
+        <p>（1）如图，数轴上点 $A$ 表示数 $a$，则 $-a$ 表示的点在何处？<br>
+        （2）在数轴上，与表示 $-5$ 的点距离等于 3 的点所表示的数是 ____。<br>
+        （3）在数轴上任取一条长度为 $\dfrac{1999}{9}$ 的线段，则此线段在这条数轴上最多能盖住的整数点的个数为 ____。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）在原点另一侧、与 $A$ 到原点等距处；（2）$-2$ 或 $-8$；（3）$\left\lfloor\dfrac{1999}{9}\right\rfloor+1=222+1=223$</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q3">
+      <h3 class="sec-title">题目 · 数轴上的中点与折叠</h3>
+
+      <div class="card"><div class="card-title">例3数轴上有 $A$、$B$、$C$ 三点，其中 $C$ 为线段 $AB$ 的中点，$O$ 为原点</div>
+        <p>（1）若 $A$ 表示的数是 $-3$，$B$ 表示的数是 5，则 $C$ 表示的数为 ____。<br>
+        （2）若 $A$ 表示的数是 $-5$，$B$ 表示的数是 $-2$，则 $C$ 表示的数为 ____。<br>
+        （3）若 $A$ 表示的数是 $-5$，$B$ 表示的数是 $m$，则 $C$ 表示的数为 ____（用含 $m$ 的代数式表示）。<br>
+        （4）若 $A$ 表示的数是 $a$，$B$ 表示的数是 $b$，则 $C$ 表示的数为 ____（用含 $a,b$ 的代数式表示）。<br>
+        （5）若 $A$ 表示的数是 $a$，$B$ 表示的数是 8，且 $OC=2$，则 $a$ 的值为 ____。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$\dfrac{-3+5}{2}=1$；（2）$\dfrac{-5-2}{2}=-\dfrac{7}{2}$；（3）$\dfrac{m-5}{2}$；（4）$\dfrac{a+b}{2}$；（5）$\left|\dfrac{a+8}{2}\right|=2\Rightarrow a=-4$ 或 $-12$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变3折叠纸面</div>
+        <p>（1）若表示 1 的点与表示 $-1$ 的点重合，则表示 $-2$ 的点与表示 ____ 的点重合。<br>
+        （2）若表示 $-1$ 的点与表示 3 的点重合，则表示 7 的点与表示 ____ 的点重合。<br>
+        （3）若数轴上 $A$、$B$ 两点之间的距离为 11（点 $A$ 在点 $B$ 的左侧），且 $A$、$B$ 两点经折叠后重合，求 $A$、$B$ 两点表示的数。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）折痕在 0，$-2$ 与 $2$ 重合；（2）折痕在 $\dfrac{-1+3}{2}=1$，$7$ 与 $2-7=-5$ 重合；（3）折痕为中点 $c$，$A=c-\dfrac{11}{2}$，$B=c+\dfrac{11}{2}$（$c$ 由图中折痕位置确定）</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q4">
+      <h3 class="sec-title">题目 · 数轴上的动点</h3>
+
+      <div class="card"><div class="card-title">例4</div>
+        <p>$A$、$B$ 两点在数轴上分别表示 $-10$ 和 20，动点 $P$ 从 $A$ 出发以 10 单位/秒向右运动，动点 $Q$ 从 $B$ 出发以 5 单位/秒向右运动，设运动时间为 $t$。</p>
+        <p>（1）当点 $P$ 运动到 $B$ 点时，求 $t$ 的值；<br>
+        （2）当 $t$ 为何值时，$P$、$Q$ 两点相遇？并求出此时点对应的数；<br>
+        （3）在此运动过程中，若 $P$、$Q$ 相距 30 个单位，直接写出运动时间 $t$。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$20-(-10)=30$，$t=\dfrac{30}{10}=3$；<br>（2）$-10+10t=20+5t\Rightarrow t=6$，相遇点 $-10+60=50$；<br>（3）$|(-10+10t)-(20+5t)|=30\Rightarrow |5t-30|=30\Rightarrow t=0$ 或 $t=12$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变4</div>
+        <p>数轴上有 $M$、$N$ 两点，点 $M$ 对应的数为 $-10$，点 $N$ 对应的数为 20。</p>
+        <p>（1）直接写出线段 $MN$ 的长：$MN=$ ____；<br>
+        （2）动点 $A$、$B$ 分别同时从 $M$、$N$ 出发，相向而行，$A$ 速度 2 单位/秒、$B$ 速度 3 单位/秒，经过多少秒 $A$、$B$ 相遇？<br>
+        （3）条件同（2），经过多少秒 $A$、$B$ 两点相距 6 个单位？</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$30$；<br>（2）$-10+2t=20-3t\Rightarrow t=6$；<br>（3）$|(-10+2t)-(20-3t)|=6\Rightarrow |5t-30|=6\Rightarrow t=\dfrac{24}{5}$ 或 $t=\dfrac{36}{5}$</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q5">
+      <h3 class="sec-title">题目 · 绝对值基本运算</h3>
+
+      <div class="card"><div class="card-title">例1</div>
+        <p>（1）在括号里填写适当的数：$|\,-3\,|=$（　），$|\,+5\,|=$（　），$|\,0\,|=$（　）；<br>
+        （2）已知 $|a|=5$，求 $a$ 的值。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$3$、$5$、$0$；（2）$a=\pm5$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变1</div>
+        <p>（1）若 $|x|=|y|$，那么 $x$ 与 $y$ 之间的关系是（　　）<br>
+        A. 相等　B. 互为相反数　C. 相等或互为相反数　D. 无法判断<br>
+        （2）已知 $|x-1|=5$，则 $x$ 的值为（　　）　A. 6　B. $-4$　C. $-6$ 或 4　D. 6 或 $-4$<br>
+        （3）如果 $|a|=3$，$|b|=1$，且 $a\gt b$，那么 $a+b$ 的值是（　　）　A. 4　B. 2　C. $-2$　D. 4 或 2</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）C；（2）$x-1=\pm5\Rightarrow x=6$ 或 $-4$，选 D；（3）$a=3$（$b=\pm1$），$a+b=4$ 或 2，选 D</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q6">
+      <h3 class="sec-title">题目 · 绝对值的非负性</h3>
+
+      <div class="card"><div class="card-title">例2</div>
+        <p>（1）利用不等号填空：$|x|$ ____ 0；<br>
+        （2）式子 $-\left|x\right|-3$ 取最大值时，$x$ 等于（　　）　A. 0　B. $\pm1$　C. 3　D. $-3$</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$\ge$（$|x|\ge0$）；（2）$-\left|x\right|-3\le -3$，取最大值时 $x=0$，选 A</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变2</div>
+        <p>（1）若 $|a+2|+|b-3|+|c-4|=0$，则 $a+2b+3c$ 的值为 ____；<br>
+        （2）若 $|x+3|$ 与 $|y-3|$ 互为相反数，则 $x+y=$ ____。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$a=-2,\ b=3,\ c=4$，$a+2b+3c=-2+6+12=16$；<br>（2）$|x+3|+|y-3|=0\Rightarrow x=-3,\ y=3$，$x+y=0$</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q7">
+      <h3 class="sec-title">题目 · 绝对值的化简</h3>
+
+      <div class="card"><div class="card-title">例1根据数轴化简</div>
+        <p>有理数 $a$、$b$、$c$ 在数轴上的位置如图所示（$a&lt;b&lt;0&lt;c$）。填空并化简：</p>
+        <p>（1）$|a|=$ ____，$|b|=$ ____，$|c|=$ ____；<br>
+        （2）判断符号：$a-b$ ____ 0，$a+c$ ____ 0；<br>
+        （3）化简：$|a-b|-|a+c|$。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$-a$、$-b$、$c$；（2）$a-b\lt 0$（负减正），$a+c$ 视 $|a|$ 与 $|c|$ 大小而定（图中给出）；（3）$|a-b|=b-a$，代入后去括号合并</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变1</div>
+        <p>如图，数轴上的三点 $A$、$B$、$C$ 分别表示有理数 $a$、$b$、$c$（$a&lt;0&lt;b&lt;c$）。</p>
+        <p>（1）填空：$a-b$ ____ 0，$a+c$ ____ 0；<br>
+        （2）化简：$|a-b|+|b-c|$。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$a-b\lt 0$，$a+c\gt 0$（$c\gt |a|$）；（2）$|a-b|=b-a$，$|b-c|=c-b$，原式 $=b-a+c-b=c-a$</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q8">
+      <h3 class="sec-title">题目 · 绝对值分类讨论</h3>
+
+      <div class="card"><div class="card-title">例2阅读与探究</div>
+        <p>（1）【问题发现】若 $a$、$b$ 均不为零，求 $\dfrac{|a|}{a}+\dfrac{|b|}{b}$ 的值。<br>
+        按两个字母中正数的个数分类：2 正 0 负时值为 2；1 正 1 负时值为 0；0 正 2 负时值为 $-2$。</p>
+        <p>（2）【拓展探究】若 $a$、$b$、$c$ 均不为零，求 $\dfrac{|a|}{a}+\dfrac{|b|}{b}+\dfrac{|c|}{c}$ 的值。<br>
+        （3）【问题解决】若 $a$、$b$、$c$ 均不为零，且 $a+b+c=0$，直接写出 $\dfrac{|a|}{a}+\dfrac{|b|}{b}+\dfrac{|c|}{c}$ 的值。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（2）按正数个数：3、1、$-1$、$-3$；（3）三数中 2 正 1 负或 1 正 2 负（不可能全同号），值为 $1$ 或 $-1$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变2直接写出答案</div>
+        <p>① 若 $a\gt 0$，则 $\dfrac{|a|}{a}=$ ____；若 $a\lt 0$，则 $\dfrac{|a|}{a}=$ ____；<br>
+        ② 若 $a,b,c$ 为有理数且 $abc\neq0$，$abc\lt 0$，则 $\dfrac{|a|}{a}+\dfrac{|b|}{b}+\dfrac{|c|}{c}$ 的值为 ____；<br>
+        ③ 若 $\dfrac{|a|}{a}+\dfrac{|b|}{b}=0$，则 $\dfrac{|ab|}{ab}=$ ____。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">① $1$；$-1$　② $abc\lt 0$ 负因子为 1 或 3 个：值为 $-1$ 或 $-3$　③ $a,b$ 异号，$\dfrac{|ab|}{ab}=-1$</div></details>
+      </div>
+    </section>
+
+    <section class="block" id="q9">
+      <h3 class="sec-title">题目 · 绝对值的几何意义</h3>
+
+      <div class="card"><div class="card-title">例1</div>
+        <p>观察每对数在数轴上对应点间的距离：$4$ 与 $-2$ 距离 6，$3$ 与 $5$ 距离 2。</p>
+        <p>（1）若数轴上 $A$、$B$ 两点分别表示有理数 $a$、$b$，则 $A$、$B$ 两点间的距离为 ____；<br>
+        （2）若数轴上的点表示的数为 $x$，点 $M$ 表示的数为 $-1$，则 $A$ 与 $M$ 两点间的距离可表示为 ____；<br>
+        （3）结合数轴，$|x-1|+|x+1|$ 的最小值为 ____。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）$|a-b|$；（2）$|x+1|$；（3）当 $-1\le x\le 1$ 时，最小值 $=1-(-1)=2$</div></details>
+      </div>
+
+      <div class="card"><div class="card-title">变1</div>
+        <p>（1）数轴上表示 3 和 $-10$ 的两点之间的距离是 ____；<br>
+        （2）数轴上表示 $a$ 和 5 的两点之间的距离是 7，则可记为 $|a-5|=7$，那么 $a=$ ____；<br>
+        （3）若数轴上表示 $x$ 的点位于 $-5$ 与 3 之间，则 $|x+5|+|x-3|=$ ____；<br>
+        （4）当 $x=$ ____ 时，$|x+2|+|x-1|+|x-3|$ 的值最小，最小值是 ____。</p>
+        <details class="answer"><summary>答案</summary><div class="ans">（1）13；（2）$a=12$ 或 $-2$；（3）$x\in(-5,3)$ 时两段距离和为定值 $8$；（4）三个点 $-2,1,3$ 取中间点 $x=1$，最小值 $=3+0+2=5$</div></details>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

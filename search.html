@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>搜索知识点 · 初中数学</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="search-index.js"></script>
+</head>
+<body>
+<div class="search-wrap">
+  <div class="site-notice">温馨提示：本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。</div>
+  <div class="search-head">
+    <a class="search-back" href="index.html">← 初中数学（目前只有七年级）·教学站</a>
+    <input id="q" class="search-input" type="text" placeholder="搜索知识点" autofocus>
+  </div>
+  <div id="results" class="search-results"></div>
+</div>
+
+<script>
+var idx = window.SEARCH_INDEX || [];
+var qEl = document.getElementById('q');
+var rEl = document.getElementById('results');
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function re_esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+// 匹配：优先连续子串；否则按"子序列"（所有字按顺序都能找到）匹配
+function findMatch(s, q){
+  var i = s.indexOf(q);
+  if(i >= 0) return {start:i, end:i+q.length, exact:true};
+  var k=0, start=-1;
+  for(var j=0;j<s.length && k<q.length;j++){
+    if(s[j]===q[k]){
+      if(start<0) start=j;
+      k++;
+    }
+  }
+  if(k===q.length) return {start:start, end:s.length, exact:false};
+  return null;
+}
+function snippet(text, q, m){
+  var start = Math.max(0, m.start-55), end = Math.min(text.length, m.start+q.length+85);
+  var seg = text.slice(start, end);
+  var out;
+  if(m.exact){
+    var re = new RegExp('(' + re_esc(q) + ')', 'gi');
+    out = seg.replace(re, '<mark>$1</mark>');
+  } else {
+    out = esc(seg);
+  }
+  return (start>0?'…':'') + out + (end<text.length?'…':'');
+}
+function doSearch(q){
+  q = q.trim();
+  if(!q){ rEl.innerHTML = '<div class="search-hint">输入关键词，搜索所有章节的知识点、定义、公式与题目。</div>'; return; }
+  var ql = q.toLowerCase();
+  var hits = [];
+  for(var k=0;k<idx.length;k++){
+    var m = findMatch(idx[k].text.toLowerCase(), ql);
+    if(m) hits.push({page:idx[k], m:m});
+  }
+  if(hits.length === 0){ rEl.innerHTML = '<div class="search-hint">没有找到与「' + esc(q) + '」相关的内容，试试其他关键词。</div>'; return; }
+  var html = '<div class="search-count">找到 ' + hits.length + ' 个页面包含「' + esc(q) + '」</div>';
+  for(var j=0;j<hits.length;j++){
+    var p = hits[j].page;
+    html += '<div class="search-item"><a class="search-item-title" href="' + p.file + '">' + esc(p.title) + '</a>'
+         + '<div class="search-snippet">' + snippet(p.text, q, hits[j].m) + '</div>'
+         + '<a class="search-go" href="' + p.file + '">查看完整页面 →</a></div>';
+  }
+  rEl.innerHTML = html;
+}
+qEl.addEventListener('input', function(){ doSearch(qEl.value); });
+var params = new URLSearchParams(location.search);
+if(params.get('q')){ qEl.value = params.get('q'); doSearch(params.get('q')); }
+</script>
+</body>
+</html>
