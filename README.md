@@ -1,4 +1,5 @@
 # Shenzhen-Junior-High-School-Entrance-Examination-Mathematics-Test
+<<<<<<< HEAD
 
 给我弟写的教辅，拿AI跑的。有问题发我，我会修
 
@@ -15,3 +16,6 @@
 
 - 本网页仅参考人教版课本以及网络开源教辅，部分知识点以及题目难免会有缺漏以及错误，仅供教学参考。
 - 全部示意图为自绘 SVG；公式由 KaTeX（CDN）渲染；支持站内搜索（`search.html` + `search-index.js`）。
+=======
+给我弟写的教辅，拿AI跑的。有问题发我，我会修
+>>>>>>> origin/main
